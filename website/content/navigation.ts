@@ -20,6 +20,9 @@ export const footerLinks = {
     { label: "How it works", href: "/how-it-works" },
     { label: "What you can do", href: "/features" },
     { label: "Ask Pravnya AI", href: "/ask-pravnya-ai" },
+    { label: "Talking board (AAC)", href: "/aac" },
+    { label: "Visual schedules", href: "/schedules" },
+    { label: "Call Pravnya", href: "/call-pravnya" },
   ],
   "For parents": [
     { label: "IEP goal tracker", href: "/iep-goal-tracker" },

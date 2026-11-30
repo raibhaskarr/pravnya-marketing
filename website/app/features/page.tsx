@@ -1,8 +1,27 @@
 import type { Metadata } from "next";
-import { ChartLineUp, ChatCircleText, CheckCircle, FileArrowUp, HouseLine, NotePencil, Target, UsersThree } from "@phosphor-icons/react/dist/ssr";
+import {
+  ChartLineUp,
+  ChatCircleText,
+  CheckCircle,
+  FileArrowUp,
+  HouseLine,
+  NotePencil,
+  Target,
+  UsersThree,
+  SpeakerHigh,
+  CalendarCheck,
+  PhoneCall,
+  BookOpenText,
+  Translate,
+  PencilSimple,
+  User,
+  Users,
+} from "@phosphor-icons/react/dist/ssr";
 import { CtaBanner } from "@/components/ui/cta-banner";
 import { Hero } from "@/components/sections/hero";
 import { PhoneMockup } from "@/components/ui/screenshot-presentations";
+import { FeatureCard } from "@/components/ui/feature-card";
+import { SectionHeading } from "@/components/ui/section-heading";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata("features");
@@ -51,26 +70,81 @@ const features = [
   {
     icon: HouseLine,
     title: "Try this at home",
-    body: "Activities shows goals your child has shown at a centre or in therapy but hasn't tried much at home yet. Tap one to log how the home try went.",
+    body: "Activities shows the goals your child has done at the centre but hasn't tried much at home — and walks you through how to try one. Each activity carries its own step list (your therapist's notes if they wrote them; otherwise general steps for that skill), with example prompts and what counts as success. Tap Done to log how the try went.",
     src: "/assets/screenshots/screenshot-activities.webp",
-    alt: "Pravnya Activities screen with Try this at home suggestions comparing centre and home entries for each goal",
-    caption: "Ideas drawn from what your child already does at the centre.",
+    alt: "Pravnya Activities walkthrough mid-flow, showing one step in the activity with a Done button",
+    caption: "A step list, not a vague suggestion.",
   },
   {
     icon: ChatCircleText,
     title: "Ask Pravnya",
-    body: "Ask a question, or tell Pravnya what happened, from the chat box on Home. It answers using your child's own goals. If you're describing something that happened, it takes you to logging with your words already filled in.",
+    body: "Ask a question, or tell Pravnya what happened, from the chat box on Home. It answers using your child's own goals — in English or Hindi, whichever you set. If you're describing something that happened, it takes you to logging with your words already filled in. If it's a clinical judgement call, it says to ask your therapist — and offers to save the question for them.",
     src: "/assets/screenshots/screenshot-ask-pravnya.webp",
-    alt: "Pravnya Home chat showing a parent's question and Pravnya's answer",
+    alt: "Pravnya Home chat showing a parent's question and Pravnya's answer, with a Save for my therapist button",
     caption: "Answers grounded in your child's goals.",
+  },
+  {
+    icon: SpeakerHigh,
+    title: "A talking board for your child",
+    body: "Give a child who doesn't speak with words a way to be heard. Big picture buttons that say the word out loud when tapped, arranged on the board the therapist sets up — put together into a sentence your child can show you or speak. 21 built-in templates, in English and Hindi. Works offline.",
+    src: "/assets/screenshots/screenshot-aac-board.webp",
+    alt: "Pravnya AAC board on a Core-24 template with the sentence bar showing four tapped words",
+    caption: "Tap pictures to build sentences — in English or Hindi.",
+  },
+  {
+    icon: CalendarCheck,
+    title: "Picture schedules the child can follow",
+    body: "First / Then, Routine, or a full day plan. One picture at a time, big on the screen, tap to hear it, tick it off when done. The therapist builds it; the parent can add photos from home. Reminders arrive before the usual time, learned from when you actually open the schedule.",
+    src: "/assets/screenshots/screenshot-schedule-step.webp",
+    alt: "Visual schedule mid-routine: one picture of a toothbrush fills the phone, with a Done button at the bottom",
+    caption: "Show what's coming next with a picture.",
+  },
+  {
+    icon: BookOpenText,
+    title: "Home practice sessions, guided by Pravnya",
+    body: "The therapist publishes a session — say five tries of \"name the fruit\" — and the parent app walks you through it one step at a time. An animated Pravnya guide explains, you put the phone down, you do the activity, then you report how each try went. Every try is logged automatically; the therapist sees the summary.",
+    src: "/assets/screenshots/screenshot-home-session.webp",
+    alt: "Home session runner screen with an animated Pravnya guide explaining an activity",
+    caption: "A structured session, run together.",
+  },
+  {
+    icon: PhoneCall,
+    title: "Call Pravnya when your hands are full",
+    body: "Hands-free. Prop the phone up, tap Call Pravnya, and Pravnya walks you through the session by voice. You do the activity with your child; Pravnya listens, counts the tries, and reads the tally back. Nothing is recorded or saved; only the structured tally lands as entries.",
+    src: "/assets/screenshots/screenshot-call-pravnya.webp",
+    alt: "Call Pravnya screen with a listening indicator and the current activity step shown",
+    caption: "A voice call, not a video call.",
   },
   {
     icon: UsersThree,
     title: "Care team and schedule",
-    body: "Invite your child's therapist by email to join their care team — resend or cancel an invite, or remove anyone at any time. Add your child's weekly therapy slots so Pravnya can offer to help you log after a session.",
+    body: "Invite your child's therapist by email. Once they join, they can write progress updates, build the home practice sessions, set up the picture schedules and the talking board, and share the IEP they wrote — all of which the parent app surfaces. The parent adds the weekly therapy slots so Pravnya can nudge you to log after each one.",
     src: "/assets/screenshots/screenshot-care-team.webp",
     alt: "Pravnya Profile showing the child's care team with a therapist and a pending invite, and a weekly therapy schedule",
-    caption: "You decide who joins your child's care team.",
+    caption: "You decide who joins. They can do their work in here.",
+  },
+];
+
+const smallCards = [
+  {
+    icon: Translate,
+    title: "English or हिन्दी",
+    body: "The whole app, and Ask Pravnya's replies, in English or Hindi. Pick on the Welcome screen or any time from Profile.",
+  },
+  {
+    icon: PencilSimple,
+    title: "Fix what you logged",
+    body: "Edited an entry by accident? Open it and change the result, the date, the support level — or delete it outright. Only entries you logged yourself.",
+  },
+  {
+    icon: User,
+    title: "Your account is yours",
+    body: "Change your name, password or language from Profile. Export everything or delete the account with a 30-day grace.",
+  },
+  {
+    icon: Users,
+    title: "More than one child?",
+    body: "Switch between kids from the Home header. Each gets their own goals, board, schedules and therapist invites.",
   },
 ];
 
@@ -93,6 +167,14 @@ export default function FeaturesPage() {
               </article>
             );
           })}
+        </div>
+      </section>
+      <section className="bg-forest-subtle py-16">
+        <div className="container-standard">
+          <SectionHeading title="A few more things, worth saying out loud." />
+          <div className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-4">
+            {smallCards.map((card) => <FeatureCard key={card.title} {...card} />)}
+          </div>
         </div>
       </section>
       <CtaBanner title="Start with one note." body="Pravnya becomes more useful as your child's entries build up." cta="Start free" />
