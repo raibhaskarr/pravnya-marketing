@@ -49,8 +49,8 @@ export default function CallPravnyaPage() {
             title="How it goes."
             body="You tap Call Pravnya from inside the session. Pravnya reads the first activity, listens as you and your child do it, counts the tries, and asks what to record. You say &ldquo;ball two of three with a little help&rdquo; — Pravnya reads it back, you say yes. On to the next activity."
           />
-          <PhoneMockup label="Pravnya screenshot"
-            src="/assets/screenshots/screenshot-call-pravnya.webp"
+          <PhoneMockup
+            label="Call Pravnya screen"
             alt="Call Pravnya screen with a listening indicator and the current activity step shown"
             caption="A voice call, not a video call."
           />

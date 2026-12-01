@@ -41,7 +41,7 @@ export default function HowItWorksPage() {
       </section>
       <section className="bg-forest-subtle py-16 md:py-20">
         <div className="container-standard grid items-center gap-10 lg:grid-cols-[0.72fr_1fr]">
-          <PhoneMockup src="/assets/screenshots/screenshot-home-session.webp" label="Home session runner" alt="Pravnya home session mid-flow with the animated Pravnya guide explaining an activity" caption="A structured session, run together." className="max-w-[280px]" />
+          <PhoneMockup label="Home session runner" alt="Pravnya home session mid-flow with the animated Pravnya guide explaining an activity" caption="A structured session, run together." className="max-w-[280px]" />
           <div>
             <SectionHeading align="left" eyebrow="Going a step further" title="When the therapist wants you to practise, Pravnya runs it with you." />
             <p className="mt-4 text-lg leading-8 text-ink-secondary">

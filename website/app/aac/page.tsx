@@ -95,8 +95,8 @@ export default function AacPage() {
 
       <section className="bg-forest-subtle py-20">
         <div className="container-standard grid items-center gap-10 lg:grid-cols-2">
-          <PhoneMockup label="Pravnya screenshot"
-            src="/assets/screenshots/screenshot-aac-weekly.webp"
+          <PhoneMockup
+            label="Weekly AAC usage summary"
             alt="Weekly AAC usage card on the parent's Home screen showing top words tapped and quiet pages"
             caption="The weekly summary a parent sees on Home."
           />
