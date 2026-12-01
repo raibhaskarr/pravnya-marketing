@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { ChatCircleText, Microphone, UsersThree, WifiSlash, Image as ImageIcon } from "@phosphor-icons/react/dist/ssr";
+import { ChatCircleText, Microphone, UsersThree, WifiSlash, Image as ImageIcon, CurrencyInr, Translate, LinkSimple, DeviceMobile, Images } from "@phosphor-icons/react/dist/ssr";
 import { Hero } from "@/components/sections/hero";
 import { FeatureCard } from "@/components/ui/feature-card";
 import { SectionHeading } from "@/components/ui/section-heading";
@@ -59,6 +59,30 @@ export default function AacPage() {
             alt="Pravnya AAC board on an iPad, 24 cells and a sentence bar on top with three tapped words"
             caption="A core board on an iPad, sentence bar on top."
           />
+        </div>
+      </section>
+
+      <section className="pb-20">
+        <div className="container-standard">
+          <SectionHeading
+            title="How Pravnya's talking board is different."
+            body="If your child already uses a dedicated AAC app or device, you know they're often expensive, English-only, and don't talk to the rest of your child's therapy record."
+          />
+          <div className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-5">
+            {[
+              { icon: CurrencyInr, title: "Free.", body: "Not ₹25,000. Not ₹40,000. Free on the parent app for every child you add." },
+              { icon: Translate, title: "Hindi-first, not a translation.", body: "English and Hindi boards side by side. Speech in both languages. Add your own words in either." },
+              { icon: LinkSimple, title: "Part of the same record.", body: "The taps go to the same place as therapy notes, IEP goals and home sessions — not a separate silo." },
+              { icon: DeviceMobile, title: "The phone you already own.", body: "Works on any Android phone or iPad with a browser. No dedicated AAC device to buy and carry." },
+              { icon: Images, title: "Imagery made for India.", body: "ARASAAC pictograms (open-licensed, Indian-language friendly) with Mulberry as a fallback. Add real photos from your kitchen or family." },
+            ].map((item) => (
+              <div key={item.title} className="rounded-2xl border border-border bg-surface p-5 shadow-s">
+                <item.icon className="h-6 w-6 text-forest" aria-hidden />
+                <h3 className="mt-3 font-display text-lg text-ink">{item.title}</h3>
+                <p className="mt-2 text-[15px] leading-6 text-ink-secondary">{item.body}</p>
+              </div>
+            ))}
+          </div>
         </div>
       </section>
 
