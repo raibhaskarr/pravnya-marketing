@@ -39,7 +39,7 @@ export default function SchedulesPage() {
         centered
         eyebrow="Visual schedules"
         title="Show what's coming next with a picture, not a sentence."
-        body="A picture schedule the child follows one step at a time. Big on the screen, tap to hear it, tick it off when done. Reminders arrive before the usual time."
+        body="Set up by the therapist for home practice, or by you for your family's own routines. The child follows one step at a time — big on the screen, tap to hear it, tick it off when done. Reminders arrive before the usual time."
       />
 
       <section className="pb-20">
