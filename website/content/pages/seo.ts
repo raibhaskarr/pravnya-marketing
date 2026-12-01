@@ -34,6 +34,21 @@ export const seo = {
     description: "Ask Pravnya answers from your child's own goals, turns what happened into entries you approve, and tells you plainly when it can't help.",
     path: "/ask-pravnya-ai",
   },
+  aac: {
+    title: "AAC Talking Board for Non-Verbal Children",
+    description: "A picture board that works offline, in English or Hindi, with recorded voices and templates built around what your child actually wants to say.",
+    path: "/aac",
+  },
+  schedules: {
+    title: "Visual Schedules for Daily Routines",
+    description: "Picture schedules the child follows one step at a time. First/Then, Routine or a Day plan. English or Hindi, with gentle reminders before the usual time.",
+    path: "/schedules",
+  },
+  callPravnya: {
+    title: "Hands-Free Voice Sessions with Pravnya",
+    description: "A hands-free voice call that walks the parent through a therapy practice session. The child does the activity; Pravnya listens and keeps the tally.",
+    path: "/call-pravnya",
+  },
   growth: {
     title: "Track Your Child's Developmental Progress",
     description: "See your child's progress against their own history and goals, never ranked against other children. Spot what's improving and what to try next.",

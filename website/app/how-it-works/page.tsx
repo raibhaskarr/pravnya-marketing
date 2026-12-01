@@ -39,6 +39,20 @@ export default function HowItWorksPage() {
           <PhoneMockup src="/assets/screenshots/screenshot-ai-review.webp" label="Pravnya AI review" alt="Pravnya AI review screen showing Found 2 pieces of evidence, with two proposed goal entries and an Add 2 approved button" caption="Nothing is saved until you approve it." className="max-w-[280px]" />
         </div>
       </section>
+      <section className="bg-forest-subtle py-16 md:py-20">
+        <div className="container-standard grid items-center gap-10 lg:grid-cols-[0.72fr_1fr]">
+          <PhoneMockup label="Home session runner" alt="Pravnya home session mid-flow with the animated Pravnya guide explaining an activity" caption="A structured session, run together." className="max-w-[280px]" />
+          <div>
+            <SectionHeading align="left" eyebrow="Going a step further" title="When the therapist wants you to practise, Pravnya runs it with you." />
+            <p className="mt-4 text-lg leading-8 text-ink-secondary">
+              The therapist publishes a session — say five tries of &ldquo;name the fruit&rdquo; — and the parent app walks you through it one step at a time. An animated Pravnya guide explains, you put the phone down, you do the activity, then you report how it went. Every try is logged automatically; the therapist sees the summary.
+            </p>
+            <p className="mt-4 text-lg leading-8 text-ink-secondary">
+              The parent can also start a short practice session without a therapist — &ldquo;Practise with Pravnya&rdquo; from Activities picks goals from your child&apos;s own history and keeps it to ten or fifteen minutes.
+            </p>
+          </div>
+        </div>
+      </section>
       <section className="py-16 md:py-20">
         <div className="container-standard">
           <SectionHeading eyebrow="Common questions" title="Starting is straightforward." />

@@ -58,7 +58,7 @@ export default function HomePage() {
               <Button href={siteConfig.signUpUrl} className="w-full sm:w-auto">Start free</Button>
               <Button href="#how-it-works" variant="ghost" className="w-full sm:w-auto">See how it works</Button>
             </div>
-            <p className="mt-5 text-sm text-ink-tertiary">Free to start · No credit card · Private by design</p>
+            <p className="mt-5 text-sm text-ink-tertiary">Free to start · No credit card · In English and हिन्दी</p>
           </div>
           <PhoneMockup
             src="/assets/screenshots/screenshot-home.webp"

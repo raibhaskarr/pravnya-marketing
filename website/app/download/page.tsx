@@ -22,7 +22,7 @@ const downloadFaq = [
 export default function DownloadPage() {
   return (
     <>
-      <Hero centered title="Use Pravnya wherever family life happens." body="Open Pravnya on the web, or get the Android app. Free to start." />
+      <Hero centered title="Use Pravnya wherever family life happens." body="Open Pravnya on the web, or get the Android app. The interface and Pravnya's AI replies work in English and हिन्दी. Free to start." />
       <section className="pb-20">
         <div className="container-standard grid gap-6 md:grid-cols-2">
           <article className="rounded-xl bg-dark-surface p-8 text-background shadow-l md:p-10">
