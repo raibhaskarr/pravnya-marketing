@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import {
+  ArrowRight,
   ChartLineUp,
   ChatCircleText,
   CheckCircle,
@@ -82,6 +84,7 @@ const features = [
     src: "/assets/screenshots/screenshot-ask-pravnya.webp",
     alt: "Pravnya Home chat showing a parent's question and Pravnya's answer, with a Save for my therapist button",
     caption: "Answers grounded in your child's goals.",
+    href: "/ask-pravnya-ai",
   },
   {
     icon: SpeakerHigh,
@@ -90,6 +93,7 @@ const features = [
     src: "/assets/screenshots/screenshot-aac-board.webp",
     alt: "Pravnya AAC board on a Core-24 template with the sentence bar showing four tapped words",
     caption: "Tap pictures to build sentences — in English or Hindi.",
+    href: "/aac",
   },
   {
     icon: CalendarCheck,
@@ -98,6 +102,7 @@ const features = [
     src: "/assets/screenshots/screenshot-schedule-step.webp",
     alt: "Visual schedule mid-routine: one picture of a toothbrush fills the phone, with a Done button at the bottom",
     caption: "Show what's coming next with a picture.",
+    href: "/schedules",
   },
   {
     icon: BookOpenText,
@@ -106,6 +111,7 @@ const features = [
     src: undefined,
     alt: "Home session runner screen with an animated Pravnya guide explaining an activity",
     caption: "A structured session, run together.",
+    href: "/how-it-works#home-sessions",
   },
   {
     icon: PhoneCall,
@@ -114,6 +120,7 @@ const features = [
     src: undefined,
     alt: "Call Pravnya screen with a listening indicator and the current activity step shown",
     caption: "A voice call, not a video call.",
+    href: "/call-pravnya",
   },
   {
     icon: UsersThree,
@@ -162,6 +169,14 @@ export default function FeaturesPage() {
                   <Icon className="h-9 w-9 text-forest" weight="duotone" aria-hidden />
                   <h2 className="mt-5 font-display text-4xl leading-tight text-ink">{feature.title}</h2>
                   <p className="mt-4 max-w-2xl text-lg leading-8 text-ink-secondary">{feature.body}</p>
+                  {"href" in feature && feature.href ? (
+                    <Link
+                      href={feature.href}
+                      className="mt-5 inline-flex items-center gap-1.5 text-base font-semibold text-forest transition hover:gap-2"
+                    >
+                      See more <ArrowRight className="h-4 w-4" aria-hidden />
+                    </Link>
+                  ) : null}
                 </div>
                 <PhoneMockup src={feature.src} label={feature.title} alt={feature.alt} caption={feature.caption} className="max-w-[270px]" />
               </article>

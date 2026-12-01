@@ -3,8 +3,8 @@ import { siteConfig } from "@/content/site";
 export const primaryNav = [
   { label: "How it works", href: "/how-it-works" },
   { label: "What you can do", href: "/features" },
-  { label: "Safety & privacy", href: "/privacy" },
-  { label: "About", href: "/about" },
+  { label: "Talking board", href: "/aac" },
+  { label: "Visual schedules", href: "/schedules" },
   { label: "For centres", href: "/partners" },
 ];
 
