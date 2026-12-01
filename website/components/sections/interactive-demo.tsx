@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { Microphone, NotePencil, Image as ImageIcon, Target, Sparkle, ArrowRight } from "@phosphor-icons/react";
+import { trackEvent } from "@/lib/analytics";
 import { cn } from "@/lib/utils";
 
 type Scenario = {
@@ -77,7 +78,12 @@ export function InteractiveDemo() {
               key={s.id}
               role="tab"
               aria-selected={isActive}
-              onClick={() => setActiveId(s.id)}
+              onClick={() => {
+                if (s.id !== activeId) {
+                  setActiveId(s.id);
+                  trackEvent("demo_scenario_switch", { scenario: s.id });
+                }
+              }}
               className={cn(
                 "rounded-full border px-5 py-2 text-sm font-semibold transition",
                 isActive

@@ -17,7 +17,9 @@ const variants = {
   light: "bg-white text-dark-surface hover:bg-gold-subtle",
 };
 
-export function Button({ href, children, variant = "primary", className }: ButtonProps) {
+export function Button({ href, children, variant = "primary", className, eventName }: ButtonProps) {
+  // Plausible tagged-events picks up the `plausible-event-name=...` class token on click.
+  const taggedClass = eventName ? `plausible-event-name=${eventName}` : undefined;
   return (
     <Link
       href={href}
@@ -26,6 +28,7 @@ export function Button({ href, children, variant = "primary", className }: Butto
         "transition duration-200",
         variants[variant],
         className,
+        taggedClass,
       )}
     >
       {children}

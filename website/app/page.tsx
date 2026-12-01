@@ -19,15 +19,31 @@ export const metadata: Metadata = pageMetadata("home");
 const homeFaq = [
   {
     question: "Who is Pravnya for?",
-    answer: "Pravnya is for parents who want one clear place for their child's goals, therapy and school updates, and what is happening at home. A diagnosis is not required.",
+    answer: "Pravnya is for parents of children with developmental needs — autism, ADHD, speech or language delays, developmental delays, learning differences and more. A diagnosis is not required to begin.",
   },
   {
-    question: "Is Pravnya a medical or diagnostic tool?",
-    answer: "No. Pravnya organizes what you and your care team record. It does not diagnose, assess or replace professional advice.",
+    question: "Is Pravnya free?",
+    answer: "Yes. The parent app is free to start with no credit card. You can add a child, log notes, upload an IEP and track goals without paying. We'll add paid options later for families and centres that need more; the core parent experience stays free.",
+  },
+  {
+    question: "Does my child need a diagnosis to use Pravnya?",
+    answer: "No. Pravnya is useful from the first developmental concern. Many parents start before a formal diagnosis is made, and others use it to keep track of a child whose needs don't fit neatly into one label.",
+  },
+  {
+    question: "Can my child's therapist use Pravnya too?",
+    answer: "Yes. Invite your child's speech therapist, OT, special educator or shadow teacher to the care team. They use a therapist panel that sees the same record you do, so you both work from the same goals and entries. You can remove anyone at any time.",
+  },
+  {
+    question: "Can I upload an IEP or therapy plan?",
+    answer: "Yes. Upload a PDF or a photo of the plan. Pravnya reads it and proposes the goals and skill items for you to review. You approve what's right, and those goals become the structure the rest of the app works against.",
   },
   {
     question: "How does Pravnya use AI?",
     answer: "Pravnya's AI reads your notes, photos of notes, voice notes and your child's IEP, and proposes goal entries for you to review. Each suggestion shows what it is based on and how confident the AI is, and nothing is saved until you approve it. Ask Pravnya answers questions using your child's own goals, and says so when it can't help.",
+  },
+  {
+    question: "Does Pravnya replace a therapist or doctor?",
+    answer: "No. Pravnya organises what you and your care team record and helps you work with your professionals — it does not diagnose, assess or replace professional care. If you're worried about something your child is doing or not doing, speak to a developmental paediatrician or qualified therapist.",
   },
   {
     question: "Who can see my child's information?",
@@ -56,7 +72,7 @@ export default function HomePage() {
               Write, photograph or speak a quick note after therapy or at home. Pravnya's AI matches it to your child's goals, you approve what's right, and progress builds up against your child's own history.
             </p>
             <div className="mt-8 flex w-full flex-col gap-4 sm:w-auto sm:flex-row">
-              <Button href={siteConfig.signUpUrl} className="w-full sm:w-auto">Start free</Button>
+              <Button href={siteConfig.signUpUrl} className="w-full sm:w-auto" eventName="hero_cta_click">Start free</Button>
               <Button href="#how-it-works" variant="ghost" className="w-full sm:w-auto">See how it works</Button>
             </div>
             <p className="mt-5 text-sm text-ink-tertiary">Free to start · No credit card · In English and हिन्दी</p>

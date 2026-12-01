@@ -37,7 +37,7 @@ export function Footer() {
           </div>
         </div>
         <div className="mt-14 border-t border-white/10 pt-8 text-sm text-[#8FAF99]">
-          © 2026 Pravnix Labs. Built with care for families.
+          © {new Date().getFullYear()} Pravnix Labs. Built with care for families.
         </div>
       </div>
     </footer>
