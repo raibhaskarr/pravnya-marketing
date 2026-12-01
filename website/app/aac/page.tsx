@@ -56,8 +56,8 @@ export default function AacPage() {
           />
           <IpadMockup label="Pravnya screenshot"
             src="/assets/screenshots/screenshot-aac-board-ipad.webp"
-            alt="Pravnya AAC board on an iPad, 24 cells and a sentence bar on top with three tapped words"
-            caption="A core board on an iPad, sentence bar on top."
+            alt="Pravnya Mealtime AAC board on an iPad, 12 big cells, sentence bar on top showing &ldquo;hungry water more&rdquo;"
+            caption="A Mealtime board on an iPad, sentence bar showing &ldquo;hungry water more.&rdquo;"
           />
         </div>
       </section>
@@ -105,13 +105,13 @@ export default function AacPage() {
           <TwoPhoneComparison
             left={{
               src: "/assets/screenshots/screenshot-aac-english.webp",
-              label: "App screenshot: AAC board in English",
-              alt: "English Core-24 AAC board open on the Home page",
+              label: "App screenshot: Mealtime AAC board in English",
+              alt: "English Mealtime AAC board — 12 cells with English labels and ARASAAC pictograms",
             }}
             right={{
               src: "/assets/screenshots/screenshot-aac-hindi.webp",
-              label: "App screenshot: AAC board in Hindi",
-              alt: "Hindi Mealtime AAC board with Devanagari labels and ARASAAC pictograms",
+              label: "App screenshot: Mealtime AAC board in Hindi",
+              alt: "Hindi Mealtime AAC board — same 12 cells with Devanagari labels",
             }}
           />
         </div>
