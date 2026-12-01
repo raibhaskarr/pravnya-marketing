@@ -3,7 +3,7 @@ import { CalendarCheck, Clock, Image as ImageIcon, Lock } from "@phosphor-icons/
 import { Hero } from "@/components/sections/hero";
 import { FeatureCard } from "@/components/ui/feature-card";
 import { SectionHeading } from "@/components/ui/section-heading";
-import { PhoneMockup, TwoPhoneComparison } from "@/components/ui/screenshot-presentations";
+import { IpadMockup, PhoneMockup, TwoPhoneComparison } from "@/components/ui/screenshot-presentations";
 import { CtaBanner } from "@/components/ui/cta-banner";
 import { pageMetadata } from "@/lib/seo";
 
@@ -49,10 +49,10 @@ export default function SchedulesPage() {
             title="One step, big on the screen."
             body="Hand the phone to the child, or hold it up where they can see. The current step is big and clear; tap it to hear the word out loud. When they're done, tap Done — the next step takes over. No scrolling, no small text, nothing else to look at."
           />
-          <PhoneMockup label="Pravnya screenshot"
-            src="/assets/screenshots/screenshot-schedule-step.webp"
-            alt="Visual schedule mid-routine: one picture of a toothbrush fills the phone, with a Done button at the bottom"
-            caption="One step at a time, child's-eye view."
+          <IpadMockup label="Pravnya screenshot"
+            src="/assets/screenshots/screenshot-schedule-step-ipad.webp"
+            alt="Visual schedule mid-routine on an iPad: one large picture fills the screen with a Done button at the bottom"
+            caption="One step at a time, child's-eye view on an iPad."
           />
         </div>
       </section>

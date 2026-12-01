@@ -54,6 +54,26 @@ export function PhoneMockup({ src, alt, label, caption, className, priority = "P
   );
 }
 
+export function IpadMockup({ src, alt, label, caption, className, priority = "P0" }: BaseProps) {
+  return (
+    <figure className={cn("mx-auto w-full max-w-[420px]", className)}>
+      <div className="rounded-[2rem] border border-ink/10 bg-ink p-2.5 shadow-l">
+        <div className="overflow-hidden rounded-[1.6rem] bg-background">
+          <div className="aspect-[834/1194] overflow-hidden">
+            <ScreenshotSlot src={src} alt={alt} label={label} />
+          </div>
+        </div>
+      </div>
+      {caption ? (
+        <figcaption className="mt-4 text-center text-sm text-ink-secondary">
+          {caption}
+          <span className="sr-only"> Screenshot priority: {priority}.</span>
+        </figcaption>
+      ) : null}
+    </figure>
+  );
+}
+
 export function TabletMockup({ src, alt, label, caption, className, priority = "P0" }: BaseProps) {
   return (
     <figure className={cn("w-full", className)}>

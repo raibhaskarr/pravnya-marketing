@@ -3,7 +3,7 @@ import { ChatCircleText, Microphone, UsersThree, WifiSlash, Image as ImageIcon }
 import { Hero } from "@/components/sections/hero";
 import { FeatureCard } from "@/components/ui/feature-card";
 import { SectionHeading } from "@/components/ui/section-heading";
-import { PhoneMockup, TwoPhoneComparison } from "@/components/ui/screenshot-presentations";
+import { IpadMockup, PhoneMockup, TwoPhoneComparison } from "@/components/ui/screenshot-presentations";
 import { CtaBanner } from "@/components/ui/cta-banner";
 import { pageMetadata } from "@/lib/seo";
 
@@ -54,10 +54,10 @@ export default function AacPage() {
             title="Tap pictures to build a sentence."
             body="Big buttons. One tap says the word out loud. Tap several and the sentence bar at the top fills up — tap it to speak the whole thing. A page button opens the next topic (food, feelings, actions). Hold to exit so a child's tap by accident doesn't close it."
           />
-          <PhoneMockup label="Pravnya screenshot"
-            src="/assets/screenshots/screenshot-aac-board.webp"
-            alt="Pravnya AAC board open on a core 24-cell page, with four words in the sentence bar at the top"
-            caption="A core board on the home page, sentence bar on top."
+          <IpadMockup label="Pravnya screenshot"
+            src="/assets/screenshots/screenshot-aac-board-ipad.webp"
+            alt="Pravnya AAC board on an iPad, 24 cells and a sentence bar on top with three tapped words"
+            caption="A core board on an iPad, sentence bar on top."
           />
         </div>
       </section>
