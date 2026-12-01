@@ -3,7 +3,10 @@ export type AnalyticsEvent =
   | "download_app"
   | "contact_submit"
   | "view_demo"
-  | "faq_open";
+  | "faq_open"
+  | "hero_cta_click"
+  | "cta_banner_click"
+  | "demo_scenario_switch";
 
 type Plausible = (event: string, options?: { props?: Record<string, string | number | boolean> }) => void;
 

@@ -20,7 +20,7 @@ export function CtaBanner({ title, body, cta = "Start free", href = siteConfig.s
         </h2>
         {body ? <p className={cn("mx-auto mt-5 max-w-2xl text-lg leading-8", dark ? "text-[#8FAF99]" : "text-ink-secondary")}>{body}</p> : null}
         <div className="mt-8">
-          <Button href={href} variant={dark ? "light" : "primary"}>
+          <Button href={href} variant={dark ? "light" : "primary"} eventName="cta_banner_click">
             {cta}
           </Button>
         </div>
