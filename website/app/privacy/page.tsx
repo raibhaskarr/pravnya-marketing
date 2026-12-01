@@ -33,7 +33,7 @@ export default function PrivacyPage() {
               <p>Your record is stored on secure servers. All data is encrypted at rest and in transit.</p>
               <p>The AI models Pravnya uses are trained on general datasets, not on individual family records.</p>
               <p>Export your complete record or delete a child&apos;s profile any time, right from the app — Data and Export on a child&apos;s profile, or Danger Zone settings to delete. You can also email <a href="mailto:support@pravnya.com" className="text-forest underline">support@pravnya.com</a> if you&apos;d rather we handle a request for you.</p>
-              <p>Pravnya does not use cookies or any third-party tracking or analytics technology. Sign-in uses a token stored on your device, not a cookie. If that changes in the future, we&apos;ll update this page and give you an opt-out before it does.</p>
+              <p>Pravnya uses Google Analytics 4 on this marketing site only (pravnya.com) to understand which pages parents find useful and where the onboarding falls apart. We send which page you visited and basic clicks like tapping Start free — never your child&apos;s information. IP addresses are anonymised, advertising cookies are off, and Google can&apos;t use what it receives from us to personalise ads. The parent app itself (where your child&apos;s record lives) runs no analytics. Sign-in uses a token stored on your device, not a cookie.</p>
               <p>Your data is stored and processed in the United States today, regardless of where your family is located.</p>
             </div>
           </div>
@@ -64,6 +64,7 @@ export default function PrivacyPage() {
                   ["Google (Gemini, Vertex AI, Cloud Storage)", "Same as above, plus voice recordings and photos/videos you upload.", "AI features and secure media storage"],
                   ["MSG91", "Your phone number and one-time verification codes only.", "Phone verification"],
                   ["Google Workspace", "Names and email addresses for messages Pravnya sends on your behalf.", "Account and invitation emails"],
+                  ["Google Analytics 4 (marketing site only)", "Anonymised page views and clicks on pravnya.com. Never your child's record.", "Understanding which pages help parents"],
                   ["Cloudinary", "Centre/organization logo images only — never your child's data.", "Centre branding"],
                   ["Render", "Your account and record data, encrypted at rest.", "Application hosting (United States)"],
                 ].map(([vendor, receives, usedFor]) => (

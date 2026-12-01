@@ -18,8 +18,6 @@ const variants = {
 };
 
 export function Button({ href, children, variant = "primary", className, eventName }: ButtonProps) {
-  // Plausible tagged-events picks up the `plausible-event-name=...` class token on click.
-  const taggedClass = eventName ? `plausible-event-name=${eventName}` : undefined;
   return (
     <Link
       href={href}
@@ -28,8 +26,8 @@ export function Button({ href, children, variant = "primary", className, eventNa
         "transition duration-200",
         variants[variant],
         className,
-        taggedClass,
       )}
+      data-analytics-event={eventName}
     >
       {children}
       <ArrowRight aria-hidden className="h-4 w-4" />
