@@ -8,6 +8,7 @@ import { CtaBanner } from "@/components/ui/cta-banner";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { PhoneMockup } from "@/components/ui/screenshot-presentations";
 import { Timeline } from "@/components/sections/timeline";
+import { InteractiveDemo } from "@/components/sections/interactive-demo";
 import { JsonLd } from "@/components/seo/json-ld";
 import { commitments, workflowSteps } from "@/content/pages/shared";
 import { siteConfig } from "@/content/site";
@@ -122,6 +123,53 @@ export default function HomePage() {
             <Link href="/how-it-works" className="inline-flex items-center gap-2 font-semibold text-forest hover:text-forest-dark">
               See the full walkthrough <ArrowRight className="h-4 w-4" />
             </Link>
+          </div>
+        </div>
+      </section>
+
+      <section className="py-16 md:py-20">
+        <div className="container-standard max-w-5xl">
+          <SectionHeading
+            eyebrow="See it in a moment"
+            title="A note becomes something you can act on."
+            body="Pick one — a voice note after therapy, a line typed at home, a photo of a worksheet — and see how Pravnya turns it into goal entries you'd approve and a small thing to try."
+          />
+          <div className="mt-10"><InteractiveDemo /></div>
+        </div>
+      </section>
+
+      <section className="border-y border-border bg-surface py-14">
+        <div className="container-standard">
+          <SectionHeading
+            title="Different journeys. One shared purpose."
+            body="A diagnosis isn't required to begin. Pravnya is used by families for a range of developmental journeys."
+          />
+          <div className="mt-8 flex flex-wrap justify-center gap-3">
+            {[
+              { label: "Autism", href: "/autism-parent-app" },
+              { label: "ADHD", href: "/adhd-parent-app" },
+              { label: "Speech & language delays", href: "/speech-therapy-progress-tracker" },
+              { label: "Developmental delays" },
+              { label: "Learning differences" },
+              { label: "Other developmental needs" },
+            ].map((item) =>
+              item.href ? (
+                <Link
+                  key={item.label}
+                  href={item.href}
+                  className="rounded-full border border-forest/30 bg-forest-subtle px-4 py-2 text-sm font-semibold text-forest transition hover:border-forest hover:bg-forest hover:text-background"
+                >
+                  {item.label}
+                </Link>
+              ) : (
+                <span
+                  key={item.label}
+                  className="rounded-full border border-border bg-background px-4 py-2 text-sm font-semibold text-ink-secondary"
+                >
+                  {item.label}
+                </span>
+              ),
+            )}
           </div>
         </div>
       </section>
