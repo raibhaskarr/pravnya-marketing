@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { ArrowRight, CheckCircle, Lock, ShieldCheck } from "@phosphor-icons/react/dist/ssr";
+import { ArrowRight, CheckCircle, ChartLineUp, House, Lock, Notebook, ShieldCheck, UsersThree } from "@phosphor-icons/react/dist/ssr";
 import { Button } from "@/components/ui/button";
 import { FeatureCard } from "@/components/ui/feature-card";
 import { FaqAccordion } from "@/components/ui/faq-accordion";
@@ -46,7 +46,7 @@ export default function HomePage() {
         <div className="container-standard grid min-w-0 items-center gap-12 lg:grid-cols-[1.05fr_0.95fr]">
           <div className="min-w-0">
             <p className="mb-5 inline-flex border-b border-forest pb-2 text-[13px] font-semibold uppercase tracking-[0.08em] text-forest">
-              Child development &amp; therapy tracker for parents
+              Every step forward matters
             </p>
             <h1 className="max-w-full break-words font-display text-[36px] font-semibold leading-[1.08] text-ink sm:text-[44px] md:text-[58px] lg:text-[64px]">
               Log what happened. See how they're growing. Know what to try next.
@@ -81,8 +81,31 @@ export default function HomePage() {
       <section className="py-16 md:py-20">
         <div className="container-standard">
           <SectionHeading
+            title="Every day brings new questions."
+            body="When you're supporting a child's development, even small moments carry weight. You don't have to figure it all out alone."
+          />
+          <div className="mt-12 grid gap-5 md:grid-cols-2 lg:grid-cols-4">
+            {[
+              { icon: ChartLineUp, title: "Is my child making progress?", body: "Small improvements can be hard to see week by week — and easy to miss in a busy family week." },
+              { icon: Notebook, title: "How do I remember everything?", body: "Therapy notes, school updates, a worksheet that came home, that one thing the OT said last month." },
+              { icon: House, title: "What should we try at home?", body: "Turning what the therapist does once a week into something you can practise at home without it feeling like homework." },
+              { icon: UsersThree, title: "How do we stay on the same page?", body: "The parent, the therapist, the school — each one holds a different piece of the same child's story." },
+            ].map((item) => (
+              <div key={item.title} className="rounded-2xl border border-border bg-surface p-6 shadow-s">
+                <item.icon className="h-7 w-7 text-forest" aria-hidden />
+                <h3 className="mt-4 font-display text-lg text-ink">{item.title}</h3>
+                <p className="mt-2 text-[15px] leading-6 text-ink-secondary">{item.body}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-surface py-16 md:py-20">
+        <div className="container-standard">
+          <SectionHeading
             eyebrow="Pravnya brings it together"
-            title="Important information is scattered everywhere."
+            title="One quiet place for your child's story."
             body="A voice note after therapy. A worksheet sent home. A goal from the IEP you want to keep an eye on. Keep it in one useful place instead of rebuilding the story from memory."
           />
           <div className="mt-12 grid gap-6 md:grid-cols-3">
