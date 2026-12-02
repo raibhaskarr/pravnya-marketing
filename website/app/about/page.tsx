@@ -6,6 +6,7 @@ import { CtaBanner } from "@/components/ui/cta-banner";
 import { FeatureCard } from "@/components/ui/feature-card";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { company, type Person } from "@/content/company";
+import { FounderStory } from "@/components/sections/founder-story";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata("about");
@@ -62,6 +63,8 @@ export default function AboutPage() {
           </p>
         </div>
       </section>
+
+      <FounderStory variant="full" />
 
       <section className="py-16 md:py-20">
         <div className="container-standard">
