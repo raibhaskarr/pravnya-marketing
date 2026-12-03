@@ -75,7 +75,7 @@ export default function HomePage() {
               <Button href={siteConfig.signUpUrl} className="w-full sm:w-auto" eventName="hero_cta_click">Start free</Button>
               <Button href="#how-it-works" variant="ghost" className="w-full sm:w-auto">See how it works</Button>
             </div>
-            <p className="mt-5 text-sm text-ink-tertiary">Free to start · No credit card · In English and हिन्दी</p>
+            <p className="mt-5 text-sm text-ink-tertiary">Free to start · No diagnosis required · In English and हिन्दी</p>
           </div>
           <PhoneMockup
             src="/assets/screenshots/screenshot-home.webp"
@@ -104,7 +104,7 @@ export default function HomePage() {
           <div className="mt-12 grid gap-5 md:grid-cols-2 lg:grid-cols-4">
             {[
               { icon: ChartLineUp, title: "Is my child making progress?", body: "Small improvements can be hard to see week by week — and easy to miss in a busy family week." },
-              { icon: Notebook, title: "How do I remember everything?", body: "Therapy notes, school updates, a worksheet that came home, that one thing the OT said last month." },
+              { icon: Notebook, title: "How do I remember everything?", body: "Therapy notes, school updates, a worksheet that came home, that one thing the occupational therapist (OT) said last month." },
               { icon: House, title: "What should we try at home?", body: "Turning what the therapist does once a week into something you can practise at home without it feeling like homework." },
               { icon: UsersThree, title: "How do we stay on the same page?", body: "The parent, the therapist, the school — each one holds a different piece of the same child's story." },
             ].map((item) => (
@@ -123,7 +123,7 @@ export default function HomePage() {
           <SectionHeading
             eyebrow="Pravnya brings it together"
             title="One quiet place for your child's story."
-            body="A voice note after therapy. A worksheet sent home. A goal from the IEP you want to keep an eye on. Keep it in one useful place instead of rebuilding the story from memory."
+            body="A voice note after therapy. A worksheet sent home. A goal from the Individualised Education Plan (IEP) you want to keep an eye on. Keep it in one useful place instead of rebuilding the story from memory."
           />
           <div className="mt-12 grid gap-6 md:grid-cols-3">
             {commitments.map((item) => <FeatureCard key={item.title} {...item} />)}
@@ -166,6 +166,7 @@ export default function HomePage() {
               { label: "ADHD", href: "/adhd-parent-app" },
               { label: "Speech & language delays", href: "/speech-therapy-progress-tracker" },
               { label: "Developmental delays" },
+              { label: "Hearing loss & communication needs" },
               { label: "Learning differences" },
               { label: "Other developmental needs" },
             ].map((item) =>

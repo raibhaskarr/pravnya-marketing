@@ -53,7 +53,6 @@ export function ParentsFeatureSection({ features }: Props) {
               label={feature.screenshot}
               alt={`${feature.title} screenshot`}
               caption={feature.screenshotCaption ?? `${feature.title} in Pravnya.`}
-              priority="P1"
               className={cn(index % 2 ? "lg:order-1" : "")}
             />
           </article>
