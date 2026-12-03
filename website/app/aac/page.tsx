@@ -56,8 +56,8 @@ export default function AacPage() {
           />
           <IpadMockup label="Pravnya screenshot"
             src="/assets/screenshots/screenshot-aac-board-ipad.webp"
-            alt="Pravnya Mealtime AAC board on an iPad, 12 big cells, sentence bar on top showing &ldquo;hungry water more&rdquo;"
-            caption="A Mealtime board on an iPad, sentence bar showing &ldquo;hungry water more.&rdquo;"
+            alt="Pravnya core AAC board on an iPad: 12 big cells (I, you, want, more, not, help, go, all done, plus four topic folders), sentence bar on top showing &ldquo;I want help&rdquo;"
+            caption="A core board on an iPad, sentence bar showing &ldquo;I want help.&rdquo;"
           />
         </div>
       </section>
