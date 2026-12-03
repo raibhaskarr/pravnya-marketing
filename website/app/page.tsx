@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { ArrowRight, CheckCircle, ChartLineUp, ChatCircleText, Compass, House, Lock, Notebook, ShieldCheck, SquaresFour, UsersThree } from "@phosphor-icons/react/dist/ssr";
+import { ArrowRight, Buildings, CheckCircle, ChartLineUp, ChatCircleText, Compass, DeviceMobileCamera, House, Lock, Notebook, ShieldCheck, SquaresFour, UsersThree } from "@phosphor-icons/react/dist/ssr";
 import { Button } from "@/components/ui/button";
 import { FeatureCard } from "@/components/ui/feature-card";
 import { FaqAccordion } from "@/components/ui/faq-accordion";
@@ -278,6 +278,63 @@ export default function HomePage() {
             <p>You decide who joins your child's care team.</p>
             <p>You can delete your account.</p>
             <Link href="/privacy" className="mt-2 font-semibold text-white underline underline-offset-4">Read our privacy promise</Link>
+          </div>
+        </div>
+      </section>
+
+      <section className="py-16 md:py-20">
+        <div className="container-standard grid items-center gap-10 lg:grid-cols-[1fr_1.1fr]">
+          <div>
+            <p className="text-[13px] font-semibold uppercase tracking-[0.08em] text-forest">For therapists & centres</p>
+            <h2 className="mt-4 font-display text-4xl leading-tight text-ink">Better connected care. Less scattered paper.</h2>
+            <p className="mt-5 text-lg leading-8 text-ink-secondary">
+              Give your team one workspace for therapy documentation, goal progress and home practice — and share the same record with the parents you support.
+            </p>
+            <Link
+              href="/partners"
+              className="mt-6 inline-flex items-center gap-2 font-semibold text-forest hover:gap-3 transition"
+            >
+              Explore Pravnya for centres <ArrowRight className="h-4 w-4" aria-hidden />
+            </Link>
+          </div>
+          <div className="grid gap-3 sm:grid-cols-2">
+            {[
+              "Therapy documentation",
+              "Goal and IEP management",
+              "Parent collaboration",
+              "Home practice sessions",
+            ].map((item) => (
+              <div key={item} className="flex items-start gap-3 rounded-xl border border-border bg-surface p-4">
+                <Buildings className="mt-0.5 h-5 w-5 shrink-0 text-forest" aria-hidden />
+                <p className="text-[15px] font-semibold text-ink">{item}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="border-y border-border bg-surface py-14">
+        <div className="container-standard grid items-center gap-8 md:grid-cols-[1.1fr_0.9fr]">
+          <div>
+            <div className="flex items-center gap-3 text-forest">
+              <DeviceMobileCamera className="h-7 w-7" aria-hidden />
+              <p className="text-[13px] font-semibold uppercase tracking-[0.08em]">Wherever your family goes</p>
+            </div>
+            <h2 className="mt-4 font-display text-3xl leading-tight text-ink md:text-4xl">Pravnya travels with you.</h2>
+            <p className="mt-4 text-lg leading-8 text-ink-secondary">
+              Log a milestone at home, after therapy or while travelling. Install the Android app, or open Pravnya in any browser — Safari on iPhone and iPad, Chrome on your laptop, Firefox on a desktop. Same account everywhere.
+            </p>
+          </div>
+          <div className="flex flex-col items-start gap-4 md:items-end">
+            <Link
+              href={siteConfig.googlePlayUrl}
+              className="inline-flex rounded-md focus:outline-none focus:ring-2 focus:ring-forest focus:ring-offset-2"
+              aria-label="Get Pravnya on Google Play"
+              data-analytics-event="download_app"
+            >
+              <img src="/assets/badges/badge-google-play.png" alt="Get it on Google Play" className="h-14 w-auto" />
+            </Link>
+            <p className="text-sm text-ink-tertiary">Android · iPhone & iPad (Safari) · Desktop browser</p>
           </div>
         </div>
       </section>
