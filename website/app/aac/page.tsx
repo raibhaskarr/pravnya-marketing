@@ -120,14 +120,15 @@ export default function AacPage() {
       <section className="bg-forest-subtle py-20">
         <div className="container-standard grid items-center gap-10 lg:grid-cols-2">
           <PhoneMockup
+            src="/assets/screenshots/screenshot-aac-weekly.webp"
             label="Weekly AAC usage summary"
-            alt="Weekly AAC usage card on the parent's Home screen showing top words tapped and quiet pages"
-            caption="The weekly summary a parent sees on Home."
+            alt="Parent Home screen showing the weekly AAC usage card: top words (I, want, help, more, go), a seven-day bar chart of taps per day, pages visited this week (Home, Actions, Feelings), and cells the child hasn't tried yet."
+            caption="What the parent sees every time they open Pravnya."
           />
           <SectionHeading
             align="left"
-            title="The therapist can see what's working."
-            body="Pravnya counts taps (never what was said, never audio). Per-day bars, top words, quiet pages, cells never tapped. The therapist looks at that view before the next session and moves words the child uses to easier squares, retires pages that stay empty, adds the words the child is asking for by pointing elsewhere."
+            title="Both of you see the same picture."
+            body="Pravnya counts taps (never what was said, never audio) and turns them into a weekly summary: top words the child used, a day-by-day chart, pages visited, and cells they haven't tried yet. The parent sees it on Home. The therapist sees the same data in more detail before the next session, and quietly adjusts the board based on what's working."
           />
         </div>
       </section>
