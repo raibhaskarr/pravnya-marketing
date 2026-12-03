@@ -9,6 +9,7 @@ import { SectionHeading } from "@/components/ui/section-heading";
 import { PhoneMockup } from "@/components/ui/screenshot-presentations";
 import { Timeline } from "@/components/sections/timeline";
 import { InteractiveDemo } from "@/components/sections/interactive-demo";
+import { FounderTeaser } from "@/components/sections/founder-story";
 import { JsonLd } from "@/components/seo/json-ld";
 import { commitments, workflowSteps } from "@/content/pages/shared";
 import { siteConfig } from "@/content/site";
@@ -265,6 +266,8 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      <FounderTeaser />
 
       <section className="bg-dark-surface py-16 text-background md:py-20">
         <div className="container-standard grid gap-10 lg:grid-cols-[0.9fr_1.1fr]">
