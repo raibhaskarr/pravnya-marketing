@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { ArrowRight, CheckCircle, ChartLineUp, House, Lock, Notebook, ShieldCheck, UsersThree } from "@phosphor-icons/react/dist/ssr";
+import { ArrowRight, CheckCircle, ChartLineUp, ChatCircleText, Compass, House, Lock, Notebook, ShieldCheck, SquaresFour, UsersThree } from "@phosphor-icons/react/dist/ssr";
 import { Button } from "@/components/ui/button";
 import { FeatureCard } from "@/components/ui/feature-card";
 import { FaqAccordion } from "@/components/ui/faq-accordion";
@@ -151,6 +151,61 @@ export default function HomePage() {
             body="Pick one — a voice note after therapy, a line typed at home, a photo of a worksheet — and see how Pravnya turns it into goal entries you'd approve and a small thing to try."
           />
           <div className="mt-10"><InteractiveDemo /></div>
+        </div>
+      </section>
+
+      <section className="bg-sage-subtle py-16 md:py-20">
+        <div className="container-standard">
+          <SectionHeading
+            eyebrow="More than a progress tracker"
+            title="One companion. Many ways to support your child."
+            body="From communication and daily routines to developmental progress, Pravnya is there for the moments that make up your child's day."
+          />
+          <div className="mt-12 grid gap-5 md:grid-cols-2 lg:grid-cols-4">
+            {[
+              {
+                icon: ChatCircleText,
+                title: "Talking board",
+                body: "Big-button picture AAC in English or Hindi, offline on the phone you already own. For when words are hard.",
+                href: "/aac",
+                cta: "Explore talking board",
+              },
+              {
+                icon: SquaresFour,
+                title: "Visual schedules",
+                body: "Picture routines the child follows one step at a time — bath, bedtime, therapy — with gentle reminders.",
+                href: "/schedules",
+                cta: "Explore visual schedules",
+              },
+              {
+                icon: ChartLineUp,
+                title: "Growth & goals",
+                body: "Milestones, IEP goals and therapy progress against your child's own history — never ranked against others.",
+                href: "/growth",
+                cta: "See growth",
+              },
+              {
+                icon: Compass,
+                title: "Ask Pravnya",
+                body: "Ask a question using your child's own goals and entries, or tell it what happened and it drafts the log for you.",
+                href: "/ask-pravnya-ai",
+                cta: "Meet Ask Pravnya",
+              },
+            ].map((item) => (
+              <Link
+                key={item.title}
+                href={item.href}
+                className="group flex flex-col rounded-2xl border border-border bg-background p-6 shadow-s transition hover:border-forest hover:shadow-l"
+              >
+                <item.icon className="h-7 w-7 text-forest" aria-hidden />
+                <h3 className="mt-4 font-display text-lg text-ink">{item.title}</h3>
+                <p className="mt-2 text-[15px] leading-6 text-ink-secondary">{item.body}</p>
+                <span className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-forest transition group-hover:gap-2">
+                  {item.cta} <ArrowRight className="h-4 w-4" aria-hidden />
+                </span>
+              </Link>
+            ))}
+          </div>
         </div>
       </section>
 
