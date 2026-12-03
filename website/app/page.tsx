@@ -24,7 +24,7 @@ const homeFaq = [
   },
   {
     question: "Is Pravnya free?",
-    answer: "Yes. The parent app is free to start with no credit card. You can add a child, log notes, upload an IEP and track goals without paying. We'll add paid options later for families and centres that need more; the core parent experience stays free.",
+    answer: "Yes, the whole app is free today with no credit card. When we launch Premium, two kinds of things will have free-tier caps that Premium raises: AI features (note matching, Ask Pravnya, Call Pravnya, IEP extraction, AI board drafts) which cost us per request, and account-level media storage. Everything else — manual logging, the AAC talking board, visual schedules, inviting therapists, viewing goals — stays free with no limits.",
   },
   {
     question: "Does my child need a diagnosis to use Pravnya?",
