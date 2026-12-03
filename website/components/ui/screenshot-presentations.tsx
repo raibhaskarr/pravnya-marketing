@@ -9,7 +9,6 @@ type ScreenshotImage = {
 type BaseProps = ScreenshotImage & {
   caption?: string;
   className?: string;
-  priority?: "P0" | "P1" | "P2";
 };
 
 function ScreenshotSlot({ src, alt, label, className }: ScreenshotImage & { className?: string }) {
@@ -33,7 +32,7 @@ function ScreenshotSlot({ src, alt, label, className }: ScreenshotImage & { clas
   );
 }
 
-export function PhoneMockup({ src, alt, label, caption, className, priority = "P0" }: BaseProps) {
+export function PhoneMockup({ src, alt, label, caption, className }: BaseProps) {
   return (
     <figure className={cn("mx-auto w-full max-w-[310px]", className)}>
       <div className="rounded-[2.25rem] border border-ink/10 bg-ink p-2 shadow-l">
@@ -47,14 +46,13 @@ export function PhoneMockup({ src, alt, label, caption, className, priority = "P
       {caption ? (
         <figcaption className="mt-4 text-center text-sm text-ink-secondary">
           {caption}
-          <span className="sr-only"> Screenshot priority: {priority}.</span>
         </figcaption>
       ) : null}
     </figure>
   );
 }
 
-export function IpadMockup({ src, alt, label, caption, className, priority = "P0" }: BaseProps) {
+export function IpadMockup({ src, alt, label, caption, className }: BaseProps) {
   return (
     <figure className={cn("mx-auto w-full max-w-[420px]", className)}>
       <div className="rounded-[2rem] border border-ink/10 bg-ink p-2.5 shadow-l">
@@ -67,14 +65,13 @@ export function IpadMockup({ src, alt, label, caption, className, priority = "P0
       {caption ? (
         <figcaption className="mt-4 text-center text-sm text-ink-secondary">
           {caption}
-          <span className="sr-only"> Screenshot priority: {priority}.</span>
         </figcaption>
       ) : null}
     </figure>
   );
 }
 
-export function TabletMockup({ src, alt, label, caption, className, priority = "P0" }: BaseProps) {
+export function TabletMockup({ src, alt, label, caption, className }: BaseProps) {
   return (
     <figure className={cn("w-full", className)}>
       <div className="rounded-[2rem] border border-ink/10 bg-ink p-3 shadow-l">
@@ -85,14 +82,13 @@ export function TabletMockup({ src, alt, label, caption, className, priority = "
       {caption ? (
         <figcaption className="mt-4 text-center text-sm text-ink-secondary">
           {caption}
-          <span className="sr-only"> Screenshot priority: {priority}.</span>
         </figcaption>
       ) : null}
     </figure>
   );
 }
 
-export function FloatingScreenshot({ src, alt, label, caption, className, priority = "P0" }: BaseProps) {
+export function FloatingScreenshot({ src, alt, label, caption, className }: BaseProps) {
   return (
     <figure className={cn("rounded-2xl border border-border bg-surface p-4 shadow-l", className)}>
       <div className="aspect-[4/3] overflow-hidden rounded-xl border border-border bg-background">
@@ -101,7 +97,6 @@ export function FloatingScreenshot({ src, alt, label, caption, className, priori
       {caption ? (
         <figcaption className="mt-4 text-center text-sm text-ink-secondary">
           {caption}
-          <span className="sr-only"> Screenshot priority: {priority}.</span>
         </figcaption>
       ) : null}
     </figure>
@@ -131,7 +126,7 @@ type AnnotatedScreenshotProps = BaseProps & {
   callouts?: string[];
 };
 
-export function AnnotatedScreenshot({ src, alt, label, caption, callouts = [], className, priority = "P0" }: AnnotatedScreenshotProps) {
+export function AnnotatedScreenshot({ src, alt, label, caption, callouts = [], className }: AnnotatedScreenshotProps) {
   return (
     <figure className={cn("rounded-2xl border border-border bg-surface p-4 shadow-l", className)}>
       <div className="grid gap-4 lg:grid-cols-[1fr_0.72fr]">
@@ -149,7 +144,6 @@ export function AnnotatedScreenshot({ src, alt, label, caption, callouts = [], c
       {caption ? (
         <figcaption className="mt-4 text-center text-sm text-ink-secondary">
           {caption}
-          <span className="sr-only"> Screenshot priority: {priority}.</span>
         </figcaption>
       ) : null}
     </figure>
@@ -160,7 +154,7 @@ type ZoomCalloutProps = BaseProps & {
   callout: string;
 };
 
-export function ZoomCallout({ src, alt, label, caption, callout, className, priority = "P0" }: ZoomCalloutProps) {
+export function ZoomCallout({ src, alt, label, caption, callout, className }: ZoomCalloutProps) {
   return (
     <figure className={cn("rounded-2xl border border-border bg-surface p-5 shadow-l", className)}>
       <div className="grid items-center gap-5 md:grid-cols-[1fr_0.7fr]">
@@ -174,7 +168,6 @@ export function ZoomCallout({ src, alt, label, caption, callout, className, prio
       {caption ? (
         <figcaption className="mt-4 text-center text-sm text-ink-secondary">
           {caption}
-          <span className="sr-only"> Screenshot priority: {priority}.</span>
         </figcaption>
       ) : null}
     </figure>
