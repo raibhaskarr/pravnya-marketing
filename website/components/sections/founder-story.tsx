@@ -1,4 +1,5 @@
-import { User } from "@phosphor-icons/react/dist/ssr";
+import Link from "next/link";
+import { ArrowRight, User } from "@phosphor-icons/react/dist/ssr";
 import { company } from "@/content/company";
 
 /** The founder story shown on /about. Renders the shared `message` + one card per
@@ -89,6 +90,54 @@ function PhotoOrPlaceholder({ src, initials, size }: { src?: string; initials: s
         <User weight="duotone" className="h-14 w-14" />
       )}
     </div>
+  );
+}
+
+/** Compact variant shown on the home page. Two small avatars + one tight line +
+ *  a link to /about. Uses the same `company.founders` content; renders a neutral
+ *  placeholder when no names are filled. */
+export function FounderTeaser() {
+  const { founders } = company;
+  const people = founders.people.filter((p) => p.name) ?? [];
+  const hasPeople = people.length > 0;
+
+  const names = hasPeople
+    ? people.map((p) => p.name).join(" & ")
+    : "the team at Pravnix Labs";
+
+  return (
+    <section className="py-14">
+      <div className="container-standard">
+        <div className="mx-auto flex max-w-4xl flex-col items-center gap-6 rounded-2xl border border-border bg-surface p-8 shadow-s md:flex-row md:gap-8 md:p-10">
+          <div className="flex shrink-0 -space-x-4">
+            {hasPeople ? (
+              people.slice(0, 2).map((person) => (
+                <PhotoOrPlaceholder
+                  key={person.name}
+                  src={person.photoSrc}
+                  initials={initialsFor(person.name)}
+                  size={72}
+                />
+              ))
+            ) : (
+              <PhotoOrPlaceholder size={72} initials="" />
+            )}
+          </div>
+          <div className="flex-1 text-center md:text-left">
+            <p className="font-display text-xl text-ink md:text-2xl">
+              Built by a mother and an aunt, raising a child on the autism spectrum.
+            </p>
+            <p className="mt-2 text-sm text-ink-secondary">{names} · Pravnix Labs</p>
+          </div>
+          <Link
+            href="/about"
+            className="inline-flex shrink-0 items-center gap-2 font-semibold text-forest transition hover:gap-3"
+          >
+            Read our story <ArrowRight className="h-4 w-4" aria-hidden />
+          </Link>
+        </div>
+      </div>
+    </section>
   );
 }
 
