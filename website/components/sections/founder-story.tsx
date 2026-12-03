@@ -1,48 +1,67 @@
 import { User } from "@phosphor-icons/react/dist/ssr";
 import { company } from "@/content/company";
 
-/** The founder note shown on /about. Set `company.founder.name` in content/company.ts
- *  to turn the placeholder (generic silhouette + draft copy) into a signed note with
- *  the real photo. No code change needed to go live. */
-export function FounderStory({ variant = "full" }: { variant?: "full" | "home" }) {
-  const { founder } = company;
-  const filled = Boolean(founder.name);
-  const compact = variant === "home";
-
-  const title = compact
-    ? "Why we built Pravnya."
-    : "Built with understanding. Designed with purpose.";
+/** The founder story shown on /about. Renders the shared `message` + one card per
+ *  person in `company.founders.people`. Each card shows a photo (or a silhouette
+ *  placeholder when `photoSrc` is omitted), the name and the role. To go live,
+ *  fill names + photos in `content/company.ts` — no code change needed. */
+export function FounderStory() {
+  const { founders } = company;
+  const people = founders.people.filter((p) => p.name) ?? [];
+  const hasPeople = people.length > 0;
 
   return (
-    <section className={compact ? "py-16" : "bg-surface py-20"}>
-      <div className="container-standard max-w-4xl">
-        <div className="grid items-center gap-10 md:grid-cols-[auto_1fr]">
-          <div className="justify-self-center">
-            <PhotoOrPlaceholder src={founder.photoSrc} initials={initialsFor(founder.name)} size={compact ? 112 : 144} />
-          </div>
-          <div>
-            <h2 className="font-display text-3xl leading-tight text-ink md:text-4xl">{title}</h2>
-            <p className="mt-5 text-[17px] leading-8 text-ink-secondary">{founder.message}</p>
-            <p className="mt-5 text-base font-semibold text-ink">
-              {filled ? (
-                <>
-                  — {founder.url ? (
-                    <a href={founder.url} rel="noopener noreferrer" target="_blank" className="hover:text-forest">
-                      {founder.name}
-                    </a>
-                  ) : (
-                    founder.name
-                  )}
-                  {founder.role ? <span className="ml-1 text-ink-secondary">· {founder.role}</span> : null}
-                </>
-              ) : (
-                <span className="text-ink-secondary">— The team at Pravnix Labs</span>
-              )}
-            </p>
-          </div>
+    <section className="bg-surface py-20">
+      <div className="container-standard max-w-4xl text-center">
+        <h2 className="font-display text-3xl leading-tight text-ink md:text-4xl">
+          Built with understanding. Designed with purpose.
+        </h2>
+        <p className="mx-auto mt-6 max-w-2xl text-[17px] leading-8 text-ink-secondary">
+          {founders.message}
+        </p>
+
+        <div
+          className={
+            hasPeople && people.length > 1
+              ? "mt-12 grid gap-10 sm:grid-cols-2"
+              : "mt-12 flex justify-center"
+          }
+        >
+          {hasPeople ? (
+            people.map((person) => <FounderCard key={person.name} person={person} />)
+          ) : (
+            <PlaceholderCard />
+          )}
         </div>
       </div>
     </section>
+  );
+}
+
+function FounderCard({ person }: { person: { name: string; role: string; photoSrc?: string; url?: string } }) {
+  return (
+    <div className="flex flex-col items-center">
+      <PhotoOrPlaceholder src={person.photoSrc} initials={initialsFor(person.name)} size={140} />
+      <p className="mt-5 font-display text-xl font-semibold text-ink">
+        {person.url ? (
+          <a href={person.url} rel="noopener noreferrer" target="_blank" className="hover:text-forest">
+            {person.name}
+          </a>
+        ) : (
+          person.name
+        )}
+      </p>
+      <p className="mt-1 max-w-xs text-sm text-ink-secondary">{person.role}</p>
+    </div>
+  );
+}
+
+function PlaceholderCard() {
+  return (
+    <div className="flex flex-col items-center">
+      <PhotoOrPlaceholder size={140} initials="" />
+      <p className="mt-5 text-base font-semibold text-ink-secondary">— The team at Pravnix Labs</p>
+    </div>
   );
 }
 

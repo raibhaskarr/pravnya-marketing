@@ -64,7 +64,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <FounderStory variant="full" />
+      <FounderStory />
 
       <section className="py-16 md:py-20">
         <div className="container-standard">
