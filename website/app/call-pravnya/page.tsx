@@ -81,16 +81,40 @@ export default function CallPravnyaPage() {
       </section>
 
       <section className="pb-20">
-        <div className="container-standard grid items-center gap-10 lg:grid-cols-2">
+        <div className="container-standard">
+          <SectionHeading
+            title="What you see on the phone."
+            body="Three screens, one short practice. Prop the phone up, tap Start call, and Pravnya takes it from there."
+          />
+          <div className="mt-12 grid gap-8 md:grid-cols-3">
+            <PhoneMockup
+              src="/assets/screenshots/screenshot-call-start.webp"
+              label="Start call screen"
+              alt="Call Pravnya prep screen: 'Talk it through with Pravnya, hands-free' with a few setup tips and a Start call button."
+              caption="Before — set up in 10 seconds."
+            />
+            <PhoneMockup
+              src="/assets/screenshots/screenshot-call-explain.webp"
+              label="Pravnya explains the session"
+              alt="Session explain screen: Pravnya introduces the practice, with a 'We're ready' button and the option to do it as a hands-free call."
+              caption="Pravnya explains what to do."
+            />
+            <PhoneMockup
+              src="/assets/screenshots/screenshot-call-live.webp"
+              label="Call in progress"
+              alt="Call Pravnya live screen: Listening indicator, Activity 1 of 4, and the current activity instructions on a dark green background."
+              caption="During — Pravnya listens; you focus on your child."
+            />
+          </div>
+        </div>
+      </section>
+
+      <section className="pb-20">
+        <div className="container-standard max-w-3xl">
           <SectionHeading
             align="left"
             title="What a call sounds like."
             body="Pravnya: &ldquo;Ball hand-to-hand, three tries. Ready?&rdquo; You and your child do it. Pravnya: &ldquo;How did that go?&rdquo; You: &ldquo;Two of three, with a little help.&rdquo; Pravnya reads it back, you say yes, and it moves to the next activity. The therapist sees the tally after the call ends."
-          />
-          <PhoneMockup
-            label="Call Pravnya screen"
-            alt="Call Pravnya screen with a listening indicator and the current activity step shown"
-            caption="A voice call, not a video call."
           />
         </div>
       </section>
