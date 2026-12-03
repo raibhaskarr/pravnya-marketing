@@ -11,15 +11,13 @@ export type Person = {
   url?: string;
 };
 
-/** A short, personal note from the founder. Shown on /about and on home if filled.
- *  Leave `name` empty to show the generic "built by a parent" placeholder instead. */
+/** A person behind Pravnya shown in the founder section.
+ *  Leave `name` empty on every entry to render the generic placeholder. */
 export type Founder = {
   name: string;
   role: string;
-  /** Path under /public — e.g. "/assets/about/founder.jpg". Omit until a real photo exists. */
+  /** Path under /public — e.g. "/assets/about/shilpa.jpg". Omit until a real photo exists. */
   photoSrc?: string;
-  /** 2–4 sentences in first person. Why Pravnya. */
-  message: string;
   /** Profile URL (LinkedIn/Twitter). Optional. */
   url?: string;
 };
@@ -33,17 +31,23 @@ export const company: {
   advisors: Person[];
   /** Company social profiles (LinkedIn, Instagram…), added to structured data. */
   profiles: string[];
-  /** Founder note. Empty name = render the placeholder; fill to go live. */
-  founder: Founder;
+  /** The founder story shown on /about. `people: []` or every name empty → placeholder. */
+  founders: {
+    /** Shared message above the signatures. 2–5 short sentences, first person plural. */
+    message: string;
+    people: Founder[];
+  };
 } = {
   legalName: "Pravnix Labs Pvt Ltd",
   team: [],
   advisors: [],
   profiles: [],
-  founder: {
-    name: "",
-    role: "",
+  founders: {
     message:
-      "Pravnya was born from a simple belief — every child's progress matters, no matter how small a step may seem. We understand how overwhelming it can be for families to manage therapy sessions, developmental goals, everyday observations and questions about their child's future. We built Pravnya to bring these pieces together, so parents feel more informed, connected and supported through their child's own developmental journey. Because every step forward matters.",
+      "Pravnya was born in our own home. Between us — a mother and an aunt — we help bring up a child on the autism spectrum. We lived the scattered therapy notes, the IEP goals we kept forgetting between sessions, the small moments we wanted to hold onto. We built Pravnya so other families wouldn't have to rebuild the story from memory every time someone asks how their child is doing. Because every step forward matters.",
+    people: [
+      { name: "Shilpa Rai", role: "Mother" },
+      { name: "Rekha Roy", role: "Aunt, raising a child on the autism spectrum" },
+    ],
   },
 };
