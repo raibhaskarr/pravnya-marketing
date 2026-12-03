@@ -91,8 +91,9 @@ export default function SchedulesPage() {
       <section className="bg-forest-subtle py-20">
         <div className="container-standard grid items-center gap-10 lg:grid-cols-2">
           <PhoneMockup
+            src="/assets/screenshots/screenshot-schedule-reminder.webp"
             label="Schedule reminder notification"
-            alt="Phone lock screen with a Pravnya notification 10 minutes before the usual bath time"
+            alt="Phone lock screen showing a Pravnya notification: 'Bath time in 10 minutes. Maya's bath schedule — tap to open.'"
             caption="A reminder lands ten minutes before the usual time."
           />
           <SectionHeading
