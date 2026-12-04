@@ -13,7 +13,7 @@ type BaseProps = ScreenshotImage & {
 
 function ScreenshotSlot({ src, alt, label, className }: ScreenshotImage & { className?: string }) {
   if (src) {
-    return <img src={src} alt={alt} className={cn("h-full w-full object-cover", className)} />;
+    return <img src={src} alt={alt} className={cn("h-full w-full object-contain", className)} />;
   }
 
   return (

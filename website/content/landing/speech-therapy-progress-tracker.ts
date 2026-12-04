@@ -13,7 +13,7 @@ export const page: LandingPage = {
     "Speech often changes in small steps: a new sound, a two-word phrase, a request made without pointing. Pravnya is a speech therapy progress tracker that helps you notice those steps, keep them in one place, and share them with your child's speech therapist.",
   screenshot: {
     src: "/assets/screenshots/screenshot-capture.webp",
-    alt: "Pravnya's Log screen on the Write tab, showing a parent's note describing what happened in their child's speech therapy session.",
+    alt: "Pravnya's Log screen on the Write tab, showing a parent's note about breakfast and a morning routine.",
     caption: "Write a few lines after a session. Pravnya matches it to your child's goals.",
   },
   sections: [

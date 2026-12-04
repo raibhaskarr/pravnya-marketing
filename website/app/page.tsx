@@ -81,8 +81,8 @@ export default function HomePage() {
           <PhoneMockup
             src="/assets/screenshots/screenshot-home.webp"
             label="Pravnya Home screen"
-            alt="Pravnya Home screen showing a milestone card, a growth highlight, a Try this at home suggestion and the bottom tab bar"
-            caption="Milestones, growth highlights and ideas to try at home, on one Home screen."
+            alt="Pravnya Home screen showing a growth highlight, milestone, picture schedule and talking board"
+            caption="Growth highlights, milestones and your child’s tools, on one Home screen."
             className="max-w-[330px]"
           />
         </div>
