@@ -76,13 +76,13 @@ export default function SchedulesPage() {
           <TwoPhoneComparison
             left={{
               src: "/assets/screenshots/screenshot-schedule-english.webp",
-              label: "App screenshot: Bedtime schedule in English",
-              alt: "English bedtime routine visual schedule showing six steps as picture cards",
+              label: "App screenshot: Bath time schedule in English",
+              alt: "English bath time routine showing the first of seven steps, Undress",
             }}
             right={{
               src: "/assets/screenshots/screenshot-schedule-hindi.webp",
               label: "App screenshot: Bedtime schedule in Hindi",
-              alt: "Hindi bedtime routine labelled सोने से पहले",
+              alt: "Hindi bedtime routine labelled सोने का समय",
             }}
           />
         </div>
