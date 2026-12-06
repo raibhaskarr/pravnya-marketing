@@ -3,6 +3,7 @@ import { siteConfig } from "@/content/site";
 export const primaryNav = [
   { label: "How it works", href: "/how-it-works" },
   { label: "What you can do", href: "/features" },
+  { label: "Pricing", href: "/pricing" },
   { label: "Talking board", href: "/aac" },
   { label: "Visual schedules", href: "/schedules" },
   { label: "For centres", href: "/partners" },
@@ -23,6 +24,7 @@ export const footerLinks = {
     { label: "Talking board (AAC)", href: "/aac" },
     { label: "Visual schedules", href: "/schedules" },
     { label: "Call Pravnya", href: "/call-pravnya" },
+    { label: "Pricing and beta access", href: "/pricing" },
   ],
   "For parents": [
     { label: "IEP goal tracker", href: "/iep-goal-tracker" },

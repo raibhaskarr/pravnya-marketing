@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { Heart, Lock, UsersThree } from "@phosphor-icons/react/dist/ssr";
 import { Hero } from "@/components/sections/hero";
 import { CtaBanner } from "@/components/ui/cta-banner";
@@ -28,6 +29,28 @@ export default function ParentsPage() {
       <section className="pb-16 md:pb-20">
         <div className="container-standard grid gap-6 md:grid-cols-3">
           {reasons.map((reason) => <FeatureCard key={reason.title} {...reason} />)}
+        </div>
+      </section>
+      <section className="bg-sage-subtle py-16 md:py-20">
+        <div className="container-standard">
+          <SectionHeading
+            eyebrow="Choose your first step"
+            title="Start with the support your family needs today."
+            body="You do not need to set up the whole app at once. Begin with communication, routines or a clearer view of progress, then add more when it becomes useful."
+          />
+          <div className="mt-10 grid gap-5 md:grid-cols-3">
+            {[
+              { title: "Help my child communicate", body: "Try a picture-based talking board in English or Hindi.", href: "/aac", link: "Explore the talking board" },
+              { title: "Make routines easier", body: "Show one step at a time with a visual schedule.", href: "/schedules", link: "Explore visual schedules" },
+              { title: "Understand progress", body: "Keep goals and everyday observations together over time.", href: "/growth", link: "Explore Growth" },
+            ].map((item) => (
+              <Link key={item.title} href={item.href} className="group rounded-2xl border border-border bg-background p-6 shadow-s transition hover:border-forest hover:shadow-l">
+                <h3 className="font-display text-xl text-ink">{item.title}</h3>
+                <p className="mt-3 leading-7 text-ink-secondary">{item.body}</p>
+                <span className="mt-5 inline-flex font-semibold text-forest transition group-hover:translate-x-0.5">{item.link} →</span>
+              </Link>
+            ))}
+          </div>
         </div>
       </section>
       <section className="bg-surface py-16 md:py-20">
