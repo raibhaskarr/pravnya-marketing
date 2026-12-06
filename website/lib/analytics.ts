@@ -1,5 +1,7 @@
 export type AnalyticsEvent =
   | "join_beta"
+  | "beta_form_start"
+  | "beta_form_error"
   | "download_app"
   | "contact_submit"
   | "view_demo"

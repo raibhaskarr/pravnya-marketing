@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Lock, ShieldCheck, XCircle } from "@phosphor-icons/react/dist/ssr";
+import { CheckCircle, Lock, ShieldCheck, XCircle } from "@phosphor-icons/react/dist/ssr";
 import { Hero } from "@/components/sections/hero";
 import { FeatureCard } from "@/components/ui/feature-card";
 import { pageMetadata } from "@/lib/seo";
@@ -13,6 +13,23 @@ export default function PrivacyPage() {
     <>
       <Hero centered eyebrow="Privacy" title="Your child's story belongs to your family. Not to us." body="Privacy is not a feature we added. It is the foundation we built on." />
       <p className="pb-8 text-center text-sm text-ink-secondary">Last updated: {lastUpdated}</p>
+      <section className="pb-16 md:pb-20">
+        <div className="container-standard">
+          <div className="mx-auto max-w-3xl text-center">
+            <p className="text-[13px] font-semibold uppercase tracking-[0.08em] text-forest">Privacy at a glance</p>
+            <h2 className="mt-3 font-display text-3xl text-ink md:text-4xl">You stay in charge of the record.</h2>
+            <p className="mt-4 text-lg leading-8 text-ink-secondary">These are the promises that matter most when you are deciding whether to put your child&apos;s information in an app.</p>
+          </div>
+          <div className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-4">
+            {[
+              ["Not sold", "We do not sell your child's information."],
+              ["Not used to train AI", "Your family record is not used to train our AI models."],
+              ["Parent-controlled", "You decide who joins the care team and can remove them."],
+              ["Export or delete", "You can export your record or delete your account."],
+            ].map(([title, body]) => <FeatureCard key={title} icon={CheckCircle} title={title} body={body} />)}
+          </div>
+        </div>
+      </section>
       <section className="bg-forest-subtle py-20">
         <div className="container-standard">
           <h2 className="text-center font-display text-4xl">Three things that will never happen.</h2>
@@ -43,7 +60,21 @@ export default function PrivacyPage() {
           </div>
         </div>
       </section>
-      <section className="bg-forest-subtle py-20">
+      <section className="bg-surface py-16 md:py-20">
+        <div className="container-standard grid gap-10 lg:grid-cols-[0.8fr_1.2fr]">
+          <div>
+            <p className="text-[13px] font-semibold uppercase tracking-[0.08em] text-forest">When AI is involved</p>
+            <h2 className="mt-3 font-display text-3xl text-ink md:text-4xl">The AI helps organise your record. It does not take over.</h2>
+          </div>
+          <div className="space-y-4 text-lg leading-8 text-ink-secondary">
+            <p>Your note, photo, voice note or plan may be sent to the AI service needed for that feature to work.</p>
+            <p>Pravnya asks the AI to work from your child&apos;s goals and record. It proposes a match or answer; you review it before anything is saved.</p>
+            <p>AI suggestions are not a diagnosis, treatment plan or substitute for your child&apos;s therapist, teacher or doctor. If Pravnya cannot answer safely, it should say so.</p>
+            <p>For the specific services involved and what each receives, see <a href="#service-providers" className="font-semibold text-forest underline underline-offset-4">the service provider list below</a>.</p>
+          </div>
+        </div>
+      </section>
+      <section id="service-providers" className="bg-forest-subtle py-20 scroll-mt-24">
         <div className="container-standard">
           <h2 className="font-display text-4xl">Who we work with.</h2>
           <p className="mt-4 max-w-2xl text-base leading-7 text-ink-secondary">

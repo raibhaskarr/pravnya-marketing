@@ -35,13 +35,13 @@ export const seo = {
     path: "/ask-pravnya-ai",
   },
   aac: {
-    title: "AAC Talking Board for Non-Verbal Children",
-    description: "A picture board that works offline, in English or Hindi, with recorded voices and templates built around what your child actually wants to say.",
+    title: "AAC App for Children in English and Hindi",
+    description: "A picture-based AAC app that works offline, in English or Hindi, with voices and templates built around what your child wants to say.",
     path: "/aac",
   },
   schedules: {
-    title: "Visual Schedules for Daily Routines",
-    description: "Picture schedules the child follows one step at a time. First/Then, Routine or a Day plan. English or Hindi, with gentle reminders before the usual time.",
+    title: "Visual Schedule App for Children",
+    description: "Picture schedules for daily routines, followed one step at a time. First/Then, Routine or Day plan in English or Hindi, with gentle reminders.",
     path: "/schedules",
   },
   callPravnya: {
@@ -50,7 +50,7 @@ export const seo = {
     path: "/call-pravnya",
   },
   growth: {
-    title: "Track Your Child's Developmental Progress",
+    title: "Child Development Progress Tracker",
     description: "See your child's progress against their own history and goals, never ranked against other children. Spot what's improving and what to try next.",
     path: "/growth",
   },
