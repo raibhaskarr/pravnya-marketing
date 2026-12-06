@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { Hero } from "@/components/sections/hero";
 import { AiExplanationCard } from "@/components/ui/ai-explanation-card";
 import { CtaBanner } from "@/components/ui/cta-banner";
@@ -66,6 +67,13 @@ export default function AskPravnyaAiPage() {
           <div className="mt-12 grid gap-6 md:grid-cols-3">
             {aiPrinciples.map((item) => <FeatureCard key={item.title} {...item} />)}
           </div>
+        </div>
+      </section>
+      <section className="py-16 md:py-20">
+        <div className="container-standard rounded-2xl border border-border bg-surface p-6 shadow-s md:p-8">
+          <p className="text-[13px] font-semibold uppercase tracking-[0.08em] text-forest">Privacy and control</p>
+          <h2 className="mt-3 font-display text-3xl text-ink">You decide what becomes part of the record.</h2>
+          <p className="mt-4 max-w-3xl text-lg leading-8 text-ink-secondary">Pravnya AI can help you organise what you share, but it does not make the decision for you. Review every suggestion, remove anything that is not right, and read exactly how Pravnya handles your information in our <Link href="/privacy" className="font-semibold text-forest underline underline-offset-4">privacy promise</Link>.</p>
         </div>
       </section>
       <CtaBanner title="Ready to log your first note?" body="Start with one session. Pravnya's AI matches it to your child's goals, and you decide what is saved." />

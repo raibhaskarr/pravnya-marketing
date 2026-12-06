@@ -30,7 +30,7 @@ export function LandingPageView({ page }: { page: LandingPage }) {
               <Button href={siteConfig.betaUrl} className="w-full sm:w-auto">Join the beta</Button>
               <Button href="/how-it-works" variant="ghost" className="w-full sm:w-auto">See how it works</Button>
             </div>
-            <p className="mt-5 text-sm text-ink-tertiary">Free to start · No credit card · Private by design</p>
+            <p className="mt-5 text-sm text-ink-tertiary">Six months free in beta · No credit card · Private by design</p>
           </div>
           <PhoneMockup src={page.screenshot.src} label={page.title} alt={page.screenshot.alt} caption={page.screenshot.caption} className="max-w-[310px]" />
         </div>
@@ -94,6 +94,11 @@ export function LandingPageView({ page }: { page: LandingPage }) {
                 </Link>
               </li>
             ))}
+            <li>
+              <Link href="/pricing" className="inline-flex items-center gap-2 font-semibold text-forest hover:text-forest-dark">
+                See pricing and beta access <ArrowRight className="h-4 w-4" aria-hidden />
+              </Link>
+            </li>
           </ul>
         </div>
       </section>

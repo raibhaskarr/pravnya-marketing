@@ -1,6 +1,6 @@
 "use client";
 
-import { FormEvent, useState } from "react";
+import { FormEvent, useRef, useState } from "react";
 import { trackEvent } from "@/lib/analytics";
 
 type Status = "idle" | "submitting" | "success" | "error";
@@ -10,6 +10,13 @@ const inputClass = "w-full rounded-sm border border-border-strong bg-white px-4 
 export function BetaInterestForm() {
   const [status, setStatus] = useState<Status>("idle");
   const [error, setError] = useState("");
+  const startedRef = useRef(false);
+
+  function markStarted() {
+    if (startedRef.current) return;
+    startedRef.current = true;
+    trackEvent("beta_form_start", { path: window.location.pathname });
+  }
 
   async function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -37,6 +44,7 @@ export function BetaInterestForm() {
     } catch (submissionError) {
       setStatus("error");
       setError(submissionError instanceof Error ? submissionError.message : "We could not send that just now. Please try again.");
+      trackEvent("beta_form_error", { path: window.location.pathname });
     }
   }
 
@@ -50,7 +58,7 @@ export function BetaInterestForm() {
   }
 
   return (
-    <form className="rounded-xl border border-border bg-surface p-6 shadow-s md:p-8" onSubmit={handleSubmit}>
+    <form className="rounded-xl border border-border bg-surface p-6 shadow-s md:p-8" onSubmit={handleSubmit} onFocus={markStarted}>
       <div className="grid gap-5">
         <label className="grid gap-2 text-sm font-semibold text-ink">
           Your name
