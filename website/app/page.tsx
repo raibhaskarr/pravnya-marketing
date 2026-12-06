@@ -64,19 +64,19 @@ export default function HomePage() {
         <div className="container-standard grid min-w-0 items-center gap-12 lg:grid-cols-[1.05fr_0.95fr]">
           <div className="min-w-0">
             <p className="mb-5 inline-flex border-b border-forest pb-2 text-[13px] font-semibold uppercase tracking-[0.08em] text-forest">
-              Every step forward matters
+              A calmer way to support your child
             </p>
             <h1 className="max-w-full break-words font-display text-[36px] font-semibold leading-[1.08] text-ink sm:text-[44px] md:text-[58px] lg:text-[64px]">
-              Log what happened. See how they're growing. Know what to try next.
+              Keep the moments that help your child grow.
             </h1>
             <p className="mt-6 max-w-2xl text-lg leading-8 text-ink-secondary">
-              Write, photograph or speak a quick note after therapy or at home. Pravnya's AI matches it to your child's goals, you approve what's right, and progress builds up against your child's own history.
+              Pravnya brings together the notes, goals, therapy moments and everyday wins that are easy to lose — so families can see what is changing and speak with confidence.
             </p>
             <div className="mt-8 flex w-full flex-col gap-4 sm:w-auto sm:flex-row">
               <Button href={siteConfig.betaUrl} className="w-full sm:w-auto" eventName="hero_cta_click">Join the beta</Button>
               <Button href="#how-it-works" variant="ghost" className="w-full sm:w-auto">See how it works</Button>
             </div>
-            <p className="mt-5 text-sm text-ink-tertiary">Six months free in beta · No diagnosis required · In English and हिन्दी</p>
+            <p className="mt-5 text-sm text-ink-tertiary">Six months free in beta · No credit card · No diagnosis required</p>
           </div>
           <PhoneMockup
             src="/assets/screenshots/screenshot-home.webp"
@@ -128,6 +128,34 @@ export default function HomePage() {
           />
           <div className="mt-12 grid gap-6 md:grid-cols-3">
             {commitments.map((item) => <FeatureCard key={item.title} {...item} />)}
+          </div>
+        </div>
+      </section>
+
+      <section className="py-16 md:py-20">
+        <div className="container-standard">
+          <SectionHeading
+            eyebrow="Start where you are"
+            title="You do not have to use everything at once."
+            body="Some families begin with a talking board. Others need a visual routine, a place to keep therapy goals, or a clearer way to notice progress. Pravnya lets you start with the support that matters today and add more when you are ready."
+          />
+          <div className="mt-10 grid gap-5 md:grid-cols-2">
+            <div className="rounded-2xl border border-border bg-background p-6 shadow-s md:p-8">
+              <p className="text-[13px] font-semibold uppercase tracking-[0.08em] text-forest">For families</p>
+              <h3 className="mt-3 font-display text-2xl text-ink">Make everyday support easier to carry.</h3>
+              <p className="mt-3 leading-7 text-ink-secondary">Use AAC, visual schedules, logging and goals in the combination that fits your child and your family right now.</p>
+              <Link href={siteConfig.betaUrl} className="mt-5 inline-flex items-center gap-2 font-semibold text-forest hover:gap-3 transition">
+                Join the family beta <ArrowRight className="h-4 w-4" aria-hidden />
+              </Link>
+            </div>
+            <div className="rounded-2xl border border-border bg-surface p-6 shadow-s md:p-8">
+              <p className="text-[13px] font-semibold uppercase tracking-[0.08em] text-forest">For therapists & centres</p>
+              <h3 className="mt-3 font-display text-2xl text-ink">Keep home and therapy connected.</h3>
+              <p className="mt-3 leading-7 text-ink-secondary">Give families and care teams a shared view of goals, sessions and the small things worth noticing between appointments.</p>
+              <Link href="/partners" className="mt-5 inline-flex items-center gap-2 font-semibold text-forest hover:gap-3 transition">
+                Explore centre partnerships <ArrowRight className="h-4 w-4" aria-hidden />
+              </Link>
+            </div>
           </div>
         </div>
       </section>
