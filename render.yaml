@@ -16,7 +16,7 @@ services:
       - key: NODE_ENV
         value: production
       - key: PRAVNYA_API_BASE_URL
-        value: https://app.pravnya.com/api/v1
+        value: https://app.pravnya.com/api
 
   - type: web
     name: pravnix-website

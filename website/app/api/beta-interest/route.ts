@@ -54,7 +54,7 @@ export async function POST(request: Request) {
     return NextResponse.json({ ok: false, error: "invalid_input" }, { status: 400 });
   }
 
-  const apiBaseUrl = process.env.PRAVNYA_API_BASE_URL ?? "http://localhost:4000/api/v1";
+  const apiBaseUrl = process.env.PRAVNYA_API_BASE_URL ?? "http://localhost:4011/api";
 
   try {
     const response = await fetch(`${apiBaseUrl.replace(/\/$/, "")}/public/beta-interest`, {
