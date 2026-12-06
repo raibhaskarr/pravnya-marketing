@@ -33,7 +33,7 @@ export function Header() {
           <Link href={siteConfig.signInUrl} className="text-[15px] text-ink-secondary transition hover:text-forest">
             Sign in
           </Link>
-          <Button href={siteConfig.signUpUrl}>Start free</Button>
+          <Button href={siteConfig.betaUrl}>Join the beta</Button>
         </div>
         <button
           type="button"

@@ -9,7 +9,7 @@ export const primaryNav = [
 ];
 
 export const mobileNav = [
-  { label: "Start free", href: siteConfig.signUpUrl },
+  { label: "Join the beta", href: siteConfig.betaUrl },
   ...primaryNav,
   { label: "Download", href: "/download" },
   { label: "Sign in", href: siteConfig.signInUrl },

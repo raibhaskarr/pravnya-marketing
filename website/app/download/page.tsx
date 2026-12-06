@@ -22,15 +22,15 @@ const downloadFaq = [
 export default function DownloadPage() {
   return (
     <>
-      <Hero centered title="Use Pravnya wherever family life happens." body="Open Pravnya on the web, or get the Android app. The interface and Pravnya's AI replies work in English and हिन्दी. Free to start." />
+      <Hero centered title="Use Pravnya wherever family life happens." body="Open Pravnya on the web, or get the Android app. The interface and Pravnya's AI replies work in English and हिन्दी. Join the beta for six months of free access." />
       <section className="pb-20">
         <div className="container-standard grid gap-6 md:grid-cols-2">
           <article className="rounded-xl bg-dark-surface p-8 text-background shadow-l md:p-10">
             <Globe className="h-14 w-14 text-mint" aria-hidden />
             <h2 className="mt-8 font-display text-3xl text-background">Use the web app</h2>
             <p className="mt-3 text-[#C8D4CC]">Works in your phone or computer browser. Nothing to download.</p>
-            <a href={siteConfig.signUpUrl} className="mt-8 inline-flex items-center gap-2 rounded-full bg-mint px-6 py-3 font-semibold text-forest transition hover:bg-background">
-              Start free <ArrowRight className="h-4 w-4" aria-hidden />
+            <a href={siteConfig.betaUrl} className="mt-8 inline-flex items-center gap-2 rounded-full bg-mint px-6 py-3 font-semibold text-forest transition hover:bg-background">
+              Join the beta <ArrowRight className="h-4 w-4" aria-hidden />
             </a>
           </article>
           <DownloadCard
@@ -67,7 +67,7 @@ export default function DownloadPage() {
           <div className="mt-10"><FaqAccordion items={downloadFaq} /></div>
         </div>
       </section>
-      <CtaBanner title="Start with one note." body="Free to start. No credit card." cta="Start free" />
+      <CtaBanner title="Join the beta with one note." body="All parent features are free for six months. No credit card required." cta="Join the beta" />
     </>
   );
 }

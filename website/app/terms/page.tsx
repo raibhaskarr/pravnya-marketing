@@ -97,7 +97,7 @@ export default function TermsPage() {
           <div>
             <h2 className="text-xl font-semibold text-ink">7. Subscriptions and billing</h2>
             <p className="mt-3">
-              Pravnya offers a free plan and an optional paid Premium plan with additional features. Current
+              Pravnya offers a Free Foundation and optional paid family plans with additional features. Current
               pricing is available at{" "}
               <a href="/pricing" className="text-forest underline">
                 pravnya.com/pricing

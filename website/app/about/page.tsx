@@ -109,7 +109,7 @@ export default function AboutPage() {
         </section>
       ) : null}
 
-      <CtaBanner title="Keep what matters in one place." cta="Start free" />
+      <CtaBanner title="Help us build what families need." body="Join the beta and share what would make Pravnya useful in everyday life." cta="Join the beta" />
     </>
   );
 }

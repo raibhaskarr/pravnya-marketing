@@ -24,7 +24,7 @@ const homeFaq = [
   },
   {
     question: "Is Pravnya free?",
-    answer: "Yes, the whole app is free today with no credit card. When we launch Premium, two kinds of things will have free-tier caps that Premium raises: AI features (note matching, Ask Pravnya, Call Pravnya, IEP extraction, AI board drafts) which cost us per request, and account-level media storage. Everything else — manual logging, the AAC talking board, visual schedules, inviting therapists, viewing goals — stays free with no limits.",
+    answer: "All parent features are free for six months during the beta, with no credit card required. After beta, Pravnya will keep a useful Free Foundation and offer a Core plan plus optional AAC Plus and Visual Schedules Plus features. We will explain the final offer before any charges begin.",
   },
   {
     question: "Does my child need a diagnosis to use Pravnya?",
@@ -73,10 +73,10 @@ export default function HomePage() {
               Write, photograph or speak a quick note after therapy or at home. Pravnya's AI matches it to your child's goals, you approve what's right, and progress builds up against your child's own history.
             </p>
             <div className="mt-8 flex w-full flex-col gap-4 sm:w-auto sm:flex-row">
-              <Button href={siteConfig.signUpUrl} className="w-full sm:w-auto" eventName="hero_cta_click">Start free</Button>
+              <Button href={siteConfig.betaUrl} className="w-full sm:w-auto" eventName="hero_cta_click">Join the beta</Button>
               <Button href="#how-it-works" variant="ghost" className="w-full sm:w-auto">See how it works</Button>
             </div>
-            <p className="mt-5 text-sm text-ink-tertiary">Free to start · No diagnosis required · In English and हिन्दी</p>
+            <p className="mt-5 text-sm text-ink-tertiary">Six months free in beta · No diagnosis required · In English and हिन्दी</p>
           </div>
           <PhoneMockup
             src="/assets/screenshots/screenshot-home.webp"
@@ -349,7 +349,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <CtaBanner title="Create your child's space in about two minutes." body="Free to start. No credit card required." cta="Start free" />
+      <CtaBanner title="Join the beta while we are learning." body="All parent features are free for six months. No credit card required." cta="Join the beta" />
     </>
   );
 }

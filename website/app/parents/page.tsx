@@ -42,7 +42,7 @@ export default function ParentsPage() {
           <div className="mt-10"><FaqAccordion items={faq} /></div>
         </div>
       </section>
-      <CtaBanner title="Start with one note worth remembering." body="Free to start. No credit card." cta="Start free" />
+      <CtaBanner title="Join the beta with your family." body="All parent features are free for six months. No credit card required." cta="Join the beta" />
     </>
   );
 }

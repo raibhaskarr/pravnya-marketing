@@ -55,7 +55,7 @@ export default function GrowthPage() {
           <p className="mt-4 text-ink-secondary">Growth describes progress; it does not assess or diagnose. Your child&apos;s therapist is the right person for clinical questions.</p>
         </div>
       </section>
-      <CtaBanner title="Start building the record now. The compound starts today." cta="Start free" />
+      <CtaBanner title="Start building the record in beta." body="All parent features are free for six months. No credit card required." cta="Join the beta" />
     </>
   );
 }

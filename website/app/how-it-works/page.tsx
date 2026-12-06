@@ -59,7 +59,7 @@ export default function HowItWorksPage() {
           <div className="mt-10"><FaqAccordion items={howFaq} /></div>
         </div>
       </section>
-      <CtaBanner title="Ready to log the first note?" body="Free to start. No credit card." cta="Start free" />
+      <CtaBanner title="Ready to join the beta?" body="All parent features are free for six months. No credit card required." cta="Join the beta" />
     </>
   );
 }

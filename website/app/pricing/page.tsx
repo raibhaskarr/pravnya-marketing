@@ -8,16 +8,33 @@ import { faqJsonLd, pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata("pricing");
 
-const tiers = [
-  ["Free", "For every family", "Manual logging, the AAC talking board, visual schedules and inviting therapists are all unlimited. AI features and total media storage have generous free-tier caps."],
-  ["Premium", "Coming later", "For families who hit the free-tier caps — same app, higher monthly limits on AI features and more account storage. Nothing on the free tier gets taken away when Premium launches."],
-  ["For centres", "Coming later", "For therapy centres and special-education schools managing many children and families. Pricing per seat; parents in your centre's circle stay on their own free tier."],
+const plans = [
+  {
+    name: "Free Foundation",
+    label: "For every family",
+    body: "A useful starting point for one child, with the basics you can keep using without a payment barrier.",
+    items: ["1 child", "Basic AAC board", "3 active visual schedules", "Manual text logging", "1 IEP or therapy-plan upload", "Basic Growth view", "1 AI-assisted log per day", "1 guided home session and 1 Call Pravnya session per month", "Text logs stored permanently"],
+  },
+  {
+    name: "Pravnya Core",
+    label: "Planned family plan",
+    body: "For families who want more room for logging, goals, AI and growth without needing every advanced communication feature.",
+    items: ["Everything in Free Foundation", "More children and goal-plan uploads", "Higher AI allowance", "Photo and voice-note storage", "Full Growth experience", "More guided home and Call Pravnya sessions", "Expanded care-team features"],
+  },
+  {
+    name: "Complete Family",
+    label: "Planned bundle",
+    body: "Pravnya Core plus the two optional feature packs for families using the whole product.",
+    items: ["Everything in Pravnya Core", "AAC Plus", "Visual Schedules Plus", "Custom boards, routines and reminders", "The best-value family option"],
+  },
 ];
 
 const pricingFaq = [
-  { question: "Is Pravnya really free?", answer: "Yes. The whole app is free today, with no credit card needed. When we launch Premium, AI features (note matching, Ask Pravnya, Call Pravnya voice sessions) will have monthly limits on the free tier — set generously so most families never hit them. Everything else — manual logging, AAC, visual schedules, inviting therapists — stays free, with no limits." },
-  { question: "What will Premium include?", answer: "Premium is not available yet. It is planned for families who hit the free-tier limits on AI features — higher caps on note matching, Ask Pravnya questions and Call Pravnya minutes, and a few extras like cross-goal pattern suggestions. Nothing available on the free tier today will be taken away when Premium launches." },
-  { question: "Why are there limits at all?", answer: "Two kinds of things cost us money as a family uses them: AI features (every call to the model costs us per request), and media storage (every photo or voice recording keeps costing us month after month). Free-tier caps on those two things let us keep Pravnya open to every family without the bill growing faster than the company can cover. Everything that doesn't cost per use — manual logging, the AAC talking board, visual schedules, viewing goals, inviting your care team — has no limit." },
+  { question: "What do beta families get?", answer: "All parent features are free for six months during the beta, including AAC Plus, Visual Schedules Plus, AI, storage and advanced sessions. No credit card is required. We will explain any paid plan before charges begin." },
+  { question: "What stays in the Free Foundation?", answer: "The Free Foundation includes one child, a basic AAC board, three active visual schedules, manual text logging, one IEP or therapy-plan upload, a basic Growth view, one AI-assisted log per day, and one guided home session and Call Pravnya session each month. Text logs remain stored; media storage is not included in the free plan." },
+  { question: "Can I buy only AAC Plus or Visual Schedules Plus?", answer: "Yes. Families can use Pravnya Core and add only the feature pack they need. AAC Plus and Visual Schedules Plus are optional extras, while Complete Family includes both at a bundle price." },
+  { question: "Why are there limits at all?", answer: "AI requests and media storage create ongoing costs for every family. Limits on those two areas let us keep the Free Foundation genuinely useful while making the paid plans sustainable." },
+  { question: "What happens after the beta?", answer: "Beta families will receive a fixed free period and early access to new features. We will share the final offer before any charges begin, and we will use beta feedback to set prices responsibly." },
   { question: "Is it free in the UAE and outside India?", answer: "Yes. Pravnya launched in India and works the same way for families in the UAE and elsewhere." },
   { question: "Do I pay to invite my child's therapist?", answer: "No. Inviting a therapist to your child's care team is free, for you and for them. Always." },
 ];
@@ -25,50 +42,67 @@ const pricingFaq = [
 export default function PricingPage() {
   return (
     <>
-      <Hero centered eyebrow="Pricing" title="Free to start. Premium for the families who need more." body="Families should not face a financial barrier to starting their child's developmental record." />
+      <Hero centered eyebrow="Pricing and beta access" title="Start with the basics. Add what your family needs." body="The Free Foundation keeps the first step open to every family. Optional feature packs let you pay for the parts you actually use." />
+      <section className="pb-16 md:pb-20">
+        <div className="container-standard">
+          <div className="rounded-2xl border border-forest/20 bg-forest-subtle p-6 text-center md:p-8">
+            <p className="text-sm font-semibold uppercase tracking-[0.08em] text-forest">Beta offer</p>
+            <h2 className="mt-3 font-display text-3xl text-forest-dark md:text-4xl">All parent features free for six months.</h2>
+            <p className="mx-auto mt-4 max-w-2xl text-lg leading-8 text-ink-secondary">No credit card required. Beta families get early access to new features and a preferential offer before any paid plan begins.</p>
+          </div>
+        </div>
+      </section>
       <section className="pb-20">
-        <div className="container-standard grid gap-6 md:grid-cols-3">
-          {tiers.map(([name, label, body]) => (
-            <article key={name} className="rounded-xl border border-border bg-surface p-8 shadow-s">
-              <p className="text-sm font-semibold uppercase tracking-[0.08em] text-forest">{label}</p>
-              <h2 className="mt-4 font-display text-3xl text-ink">{name}</h2>
-              <p className="mt-5 text-base leading-7 text-ink-secondary">{body}</p>
+        <div className="container-standard grid gap-6 lg:grid-cols-3">
+          {plans.map((plan, index) => (
+            <article key={plan.name} className={index === 0 ? "rounded-xl border border-forest bg-surface p-8 shadow-s" : "rounded-xl border border-border bg-surface p-8 shadow-s"}>
+              <p className="text-sm font-semibold uppercase tracking-[0.08em] text-forest">{plan.label}</p>
+              <h2 className="mt-4 font-display text-3xl text-ink">{plan.name}</h2>
+              <p className="mt-5 text-base leading-7 text-ink-secondary">{plan.body}</p>
+              <ul className="mt-6 space-y-3 text-sm leading-6 text-ink-secondary">
+                {plan.items.map((item) => <li key={item} className="flex gap-2"><span className="text-forest">✓</span><span>{item}</span></li>)}
+              </ul>
+              <p className="mt-8 border-t border-border pt-5 text-sm font-semibold text-forest">Final pricing will be set with beta feedback.</p>
             </article>
           ))}
+        </div>
+        <div className="container-standard mt-6 grid gap-6 md:grid-cols-2">
+          <article className="rounded-xl border border-border bg-background p-8">
+            <p className="text-sm font-semibold uppercase tracking-[0.08em] text-forest">Optional add-on</p>
+            <h2 className="mt-3 font-display text-2xl text-ink">AAC Plus</h2>
+            <p className="mt-3 leading-7 text-ink-secondary">Custom boards, symbols, recorded voices, sentence-building and richer communication layouts for families who need more than the basic board.</p>
+          </article>
+          <article className="rounded-xl border border-border bg-background p-8">
+            <p className="text-sm font-semibold uppercase tracking-[0.08em] text-forest">Optional add-on</p>
+            <h2 className="mt-3 font-display text-2xl text-ink">Visual Schedules Plus</h2>
+            <p className="mt-3 leading-7 text-ink-secondary">Unlimited routines, custom images and steps, reusable templates, reminders and richer completion tracking.</p>
+          </article>
         </div>
       </section>
       <section className="bg-surface py-16 md:py-20">
         <div className="container-standard max-w-3xl">
-          <h2 className="font-display text-3xl text-ink md:text-4xl">Everything in Pravnya today is free.</h2>
-          <p className="mt-4 text-lg leading-8 text-ink-secondary">There is no paid plan yet. Families in India, the UAE and everywhere else get the full app. The split below is what we&apos;ll keep when Premium launches, so you know exactly what you&apos;re getting into.</p>
+          <h2 className="font-display text-3xl text-ink md:text-4xl">How the model works</h2>
+          <p className="mt-4 text-lg leading-8 text-ink-secondary">We are using the beta to test the limits and prices with families. The principle is simple: keep a genuinely useful foundation free, and let families add only the capabilities they need.</p>
 
-          <p className="mt-10 font-display text-xl text-ink">What stays free, with no limits, forever</p>
+          <p className="mt-10 font-display text-xl text-ink">Free Foundation</p>
           <ul className="mt-4 list-disc space-y-2 pl-6 text-lg leading-8 text-ink-secondary">
-            <li>Manual logging — write what happened, or type a quick note</li>
-            <li>The AAC talking board — tap, speak, build sentences with every built-in template, in English or Hindi</li>
-            <li>Visual schedules — every built-in routine, in English or Hindi</li>
-            <li>Viewing goals, growth and your child&apos;s journey</li>
-            <li>Inviting therapists, special educators and family to your care team</li>
-            <li>The web app and the Android app</li>
-            <li>Export and delete your data any time</li>
+            <li>One child, manual text logging and one IEP or therapy-plan upload</li>
+            <li>Basic AAC and three active visual schedules</li>
+            <li>Basic Growth view and one AI-assisted log per day</li>
+            <li>One guided home session and one Call Pravnya session per month</li>
+            <li>Text logs, data export and account deletion</li>
           </ul>
 
-          <p className="mt-10 font-display text-xl text-ink">What will have monthly limits on free (Premium raises them)</p>
+          <p className="mt-10 font-display text-xl text-ink">What Core and the add-ons unlock</p>
           <ul className="mt-4 list-disc space-y-2 pl-6 text-lg leading-8 text-ink-secondary">
-            <li>AI matching notes, photos and voice notes to your child&apos;s goals</li>
-            <li>Ask Pravnya questions</li>
-            <li>Call Pravnya voice sessions (real-time voice AI is the costliest thing we run)</li>
-            <li>IEP or therapy-plan extraction from a PDF</li>
-            <li>AI drafting of a new AAC board from your notes</li>
+            <li>Higher AI limits, including note, photo and voice matching</li>
+            <li>Photo and voice-note storage</li>
+            <li>More children, goal plans and guided sessions</li>
+            <li>Full Growth experience and expanded care-team features</li>
+            <li>AAC Plus and Visual Schedules Plus as optional extras</li>
           </ul>
 
-          <p className="mt-10 font-display text-xl text-ink">What will have an account-level cap on free (Premium raises it)</p>
-          <ul className="mt-4 list-disc space-y-2 pl-6 text-lg leading-8 text-ink-secondary">
-            <li>Total photos, videos and your own voice recordings stored in your account</li>
-            <li>Number of children on a single family account</li>
-          </ul>
-
-          <p className="mt-8 text-ink-secondary">The split follows the bill. Features that cost us money per use get caps; features that don&apos;t, stay unlimited forever. Caps will be set so most families never hit them. See everything in detail on <Link href="/features" className="font-semibold text-forest underline underline-offset-4">What you can do</Link>.</p>
+          <p className="mt-8 text-ink-secondary">The split follows the cost of running the product. AI requests and media storage need sustainable limits; the beta will help us set those limits fairly. See the product capabilities on <Link href="/features" className="font-semibold text-forest underline underline-offset-4">What you can do</Link>.</p>
         </div>
       </section>
       <section className="py-16 md:py-20">
@@ -78,8 +112,7 @@ export default function PricingPage() {
           <div className="mt-10"><FaqAccordion items={pricingFaq} /></div>
         </div>
       </section>
-      <CtaBanner title="Start with the record." body="No countdown timers. No urgency pressure. Just a useful place to begin." />
+      <CtaBanner title="Join the beta while we are learning." body="All parent features are free for six months. No credit card required." cta="Join the beta" />
     </>
   );
 }
-

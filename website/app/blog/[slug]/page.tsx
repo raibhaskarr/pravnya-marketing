@@ -75,7 +75,7 @@ export default async function BlogPostPage({ params }: Props) {
           </div>
         </section>
       ) : null}
-      <CtaBanner title="Keep your child's progress in one place." body="Free to start. No credit card required." cta="Start free" />
+      <CtaBanner title="Keep your child's progress in one place." body="Join the beta for six months of free parent access. No credit card required." cta="Join the beta" />
     </>
   );
 }

@@ -55,9 +55,14 @@ export const seo = {
     path: "/growth",
   },
   pricing: {
-    title: "Pricing: Free to Start",
-    description: "Pravnya is free to start for families, with no credit card needed. See what the free plan includes and what Premium adds for families who need more.",
+    title: "Pricing and Beta Access for Families",
+    description: "See Pravnya's Free Foundation, planned family plans and optional AAC and visual schedule features. Join the beta for six months free.",
     path: "/pricing",
+  },
+  beta: {
+    title: "Join the Pravnya Beta",
+    description: "Join the Pravnya beta as a parent, therapist or centre. All parent features are free for six months, with no credit card required.",
+    path: "/beta",
   },
   about: {
     title: "About Us: Why We Built Pravnya",
@@ -87,7 +92,7 @@ export const seo = {
   },
   download: {
     title: "Download the App for Android and Web",
-    description: "Use Pravnya in any phone or computer browser, or get the Android app from Google Play. Free to start for parents in India, the UAE and beyond.",
+    description: "Use Pravnya in any phone or computer browser, or get the Android app from Google Play. Join the beta for six months of free parent access.",
     path: "/download",
   },
   contact: {

@@ -10,7 +10,7 @@ type Props = {
   variant?: "light" | "dark";
 };
 
-export function CtaBanner({ title, body, cta = "Start free", href = siteConfig.signUpUrl, variant = "light" }: Props) {
+export function CtaBanner({ title, body, cta = "Join the beta", href = siteConfig.betaUrl, variant = "light" }: Props) {
   const dark = variant === "dark";
   return (
     <section className={cn("py-20 md:py-24", dark ? "bg-dark-surface" : "bg-forest-subtle")}>

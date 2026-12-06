@@ -27,7 +27,7 @@ export function LandingPageView({ page }: { page: LandingPage }) {
             </h1>
             <p className="mt-6 max-w-2xl text-lg leading-8 text-ink-secondary">{page.intro}</p>
             <div className="mt-8 flex w-full flex-col gap-4 sm:w-auto sm:flex-row">
-              <Button href={siteConfig.signUpUrl} className="w-full sm:w-auto">Start free</Button>
+              <Button href={siteConfig.betaUrl} className="w-full sm:w-auto">Join the beta</Button>
               <Button href="/how-it-works" variant="ghost" className="w-full sm:w-auto">See how it works</Button>
             </div>
             <p className="mt-5 text-sm text-ink-tertiary">Free to start · No credit card · Private by design</p>
@@ -98,7 +98,7 @@ export function LandingPageView({ page }: { page: LandingPage }) {
         </div>
       </section>
 
-      <CtaBanner title="Start with one note." body="Free to start. No credit card required." cta="Start free" />
+      <CtaBanner title="Start with one note in the beta." body="All parent features are free for six months. No credit card required." cta="Join the beta" />
     </>
   );
 }

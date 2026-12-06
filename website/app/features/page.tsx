@@ -192,7 +192,7 @@ export default function FeaturesPage() {
           </div>
         </div>
       </section>
-      <CtaBanner title="Start with one note." body="Pravnya becomes more useful as your child's entries build up." cta="Start free" />
+      <CtaBanner title="Start with one note in the beta." body="All parent features are free for six months. No credit card required." cta="Join the beta" />
     </>
   );
 }

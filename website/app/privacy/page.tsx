@@ -33,7 +33,7 @@ export default function PrivacyPage() {
               <p>Your record is stored on secure servers. All data is encrypted at rest and in transit.</p>
               <p>The AI models Pravnya uses are trained on general datasets, not on individual family records.</p>
               <p>Export your complete record or delete a child&apos;s profile any time, right from the app — Data and Export on a child&apos;s profile, or Danger Zone settings to delete. You can also email <a href="mailto:support@pravnya.com" className="text-forest underline">support@pravnya.com</a> if you&apos;d rather we handle a request for you.</p>
-              <p>Pravnya uses Google Analytics 4 on this marketing site only (pravnya.com) to understand which pages parents find useful and where the onboarding falls apart. We send which page you visited and basic clicks like tapping Start free — never your child&apos;s information. IP addresses are anonymised, advertising cookies are off, and Google can&apos;t use what it receives from us to personalise ads. The parent app itself (where your child&apos;s record lives) runs no analytics. Sign-in uses a token stored on your device, not a cookie.</p>
+              <p>Pravnya uses Google Analytics 4 on this marketing site only (pravnya.com) to understand which pages parents find useful and where the onboarding falls apart. We send which page you visited and basic clicks like tapping Join the beta — never your child&apos;s information. IP addresses are anonymised, advertising cookies are off, and Google can&apos;t use what it receives from us to personalise ads. The parent app itself (where your child&apos;s record lives) runs no analytics. Sign-in uses a token stored on your device, not a cookie.</p>
               <p>Your data is stored and processed in the United States today, regardless of where your family is located.</p>
             </div>
           </div>
@@ -82,4 +82,3 @@ export default function PrivacyPage() {
     </>
   );
 }
-
