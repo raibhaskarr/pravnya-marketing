@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import {
   Briefcase,
   Buildings,
@@ -78,10 +79,10 @@ export default function PartnersPage() {
         eyebrow="For therapy centres & practices"
         title="Partner with Pravnya."
         body="Give your team one place to track the children you support, and help the families you see keep that same record at home."
-        primaryCta="Let's talk"
-        primaryHref="mailto:partnerships@pravnya.com"
-        secondaryCta="Read how Pravnya works"
-        secondaryHref="/how-it-works"
+        primaryCta="Join the centre pilot"
+        primaryHref="/beta"
+        secondaryCta="Email partnerships"
+        secondaryHref="mailto:partnerships@pravnya.com"
       />
 
       <section className="py-16 md:py-20">
@@ -91,6 +92,28 @@ export default function PartnersPage() {
             {ways.map((item) => (
               <FeatureCard key={item.title} {...item} />
             ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="py-16 md:py-20">
+        <div className="container-standard">
+          <SectionHeading eyebrow="A thoughtful pilot" title="Start small, learn together, then expand." body="We are working with centres and therapists directly during beta so the workflow fits real sessions and real family routines." />
+          <div className="mt-12 grid gap-5 md:grid-cols-3">
+            {[
+              { step: "01", title: "Tell us how you work", body: "Share your practice, team size and the families or goals you want to support." },
+              { step: "02", title: "Choose a small pilot", body: "Start with one therapist, one workflow or a small group of families. We will agree the right scope together." },
+              { step: "03", title: "Connect home and therapy", body: "Use shared goals and updates to see what is happening between sessions, then tell us what should improve." },
+            ].map((item) => (
+              <div key={item.step} className="rounded-2xl border border-border bg-surface p-6 shadow-s md:p-8">
+                <p className="text-sm font-semibold tracking-[0.08em] text-forest">{item.step}</p>
+                <h3 className="mt-4 font-display text-2xl text-ink">{item.title}</h3>
+                <p className="mt-3 leading-7 text-ink-secondary">{item.body}</p>
+              </div>
+            ))}
+          </div>
+          <div className="mt-8 text-center">
+            <Link href="/beta" className="font-semibold text-forest underline underline-offset-4">Tell us about a centre or therapist pilot →</Link>
           </div>
         </div>
       </section>

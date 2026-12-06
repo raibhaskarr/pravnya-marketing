@@ -29,10 +29,17 @@ const plans = [
   },
 ];
 
+const paths = [
+  { title: "I am getting started", body: "Choose Free Foundation for one child and the essentials.", plan: "Free Foundation" },
+  { title: "I need more room", body: "Choose Core for more children, storage, AI and sessions.", plan: "Pravnya Core" },
+  { title: "Communication is my priority", body: "Choose Core and add AAC Plus. You do not need Visual Schedules Plus.", plan: "Core + AAC Plus" },
+  { title: "Routines are my priority", body: "Choose Core and add Visual Schedules Plus. You do not need AAC Plus.", plan: "Core + Visual Schedules Plus" },
+];
+
 const pricingFaq = [
   { question: "What do beta families get?", answer: "All parent features are free for six months during the beta, including AAC Plus, Visual Schedules Plus, AI, storage and advanced sessions. No credit card is required. We will explain any paid plan before charges begin." },
   { question: "What stays in the Free Foundation?", answer: "The Free Foundation includes one child, a basic AAC board, three active visual schedules, manual text logging, one IEP or therapy-plan upload, a basic Growth view, one AI-assisted log per day, and one guided home session and Call Pravnya session each month. Text logs remain stored; media storage is not included in the free plan." },
-  { question: "Can I buy only AAC Plus or Visual Schedules Plus?", answer: "Yes. Families can use Pravnya Core and add only the feature pack they need. AAC Plus and Visual Schedules Plus are optional extras, while Complete Family includes both at a bundle price." },
+  { question: "Can I choose only AAC Plus or Visual Schedules Plus?", answer: "Yes. The plan is for families to use Pravnya Core and add only the feature pack they need. AAC Plus and Visual Schedules Plus are separate optional extras, while Complete Family includes both at a bundle price. You should not need to pay for the pack you do not use." },
   { question: "Why are there limits at all?", answer: "AI requests and media storage create ongoing costs for every family. Limits on those two areas let us keep the Free Foundation genuinely useful while making the paid plans sustainable." },
   { question: "What happens after the beta?", answer: "Beta families will receive a fixed free period and early access to new features. We will share the final offer before any charges begin, and we will use beta feedback to set prices responsibly." },
   { question: "Is it free in the UAE and outside India?", answer: "Yes. Pravnya launched in India and works the same way for families in the UAE and elsewhere." },
@@ -42,13 +49,31 @@ const pricingFaq = [
 export default function PricingPage() {
   return (
     <>
-      <Hero centered eyebrow="Pricing and beta access" title="Start with the basics. Add what your family needs." body="The Free Foundation keeps the first step open to every family. Optional feature packs let you pay for the parts you actually use." />
+      <Hero centered eyebrow="Pricing and beta access" title="Start with the basics. Add what your family needs." body="The Free Foundation keeps the first step open to every family. Core gives you more room, while AAC Plus and Visual Schedules Plus let you add only the capabilities your family uses." />
       <section className="pb-16 md:pb-20">
         <div className="container-standard">
           <div className="rounded-2xl border border-forest/20 bg-forest-subtle p-6 text-center md:p-8">
             <p className="text-sm font-semibold uppercase tracking-[0.08em] text-forest">Beta offer</p>
             <h2 className="mt-3 font-display text-3xl text-forest-dark md:text-4xl">All parent features free for six months.</h2>
             <p className="mx-auto mt-4 max-w-2xl text-lg leading-8 text-ink-secondary">No credit card required. Beta families get early access to new features and a preferential offer before any paid plan begins.</p>
+          </div>
+        </div>
+      </section>
+      <section className="pb-16 md:pb-20">
+        <div className="container-standard">
+          <div className="mx-auto max-w-3xl text-center">
+            <p className="text-[13px] font-semibold uppercase tracking-[0.08em] text-forest">Choose your path</p>
+            <h2 className="mt-3 font-display text-3xl text-ink md:text-4xl">You do not have to pay for features you do not need.</h2>
+            <p className="mt-4 text-lg leading-8 text-ink-secondary">During beta, every parent feature is available. After beta, the plan is to keep the foundation free and make the advanced feature packs optional.</p>
+          </div>
+          <div className="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-4">
+            {paths.map((path) => (
+              <div key={path.title} className="rounded-xl border border-border bg-background p-5">
+                <h3 className="font-display text-xl text-ink">{path.title}</h3>
+                <p className="mt-3 text-[15px] leading-6 text-ink-secondary">{path.body}</p>
+                <p className="mt-5 text-sm font-semibold text-forest">{path.plan}</p>
+              </div>
+            ))}
           </div>
         </div>
       </section>
