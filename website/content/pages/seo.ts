@@ -110,6 +110,7 @@ export const seo = {
     title: "Careers",
     description: "Join the small team building Pravnya, a private child development companion for families. We welcome people who care about responsible AI.",
     path: "/careers",
+    noindex: true,
   },
 } as const satisfies Record<string, SeoPage>;
 

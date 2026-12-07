@@ -1,14 +1,14 @@
 # Pravnya.com Website Asset Checklist
 
-Date: 2026-07-01
+Date: 2026-12-07
 Owner: Pravnix Labs
 Source: Website Design & Content Handbook
 
 ## Summary
 
-This checklist maps every required production asset for replacing current website placeholders. Do not use random
-stock imagery. Assets should follow the handbook: warm natural light, parent-first, privacy-conscious, premium,
-calm, and non-clinical.
+This checklist is the current asset inventory, not a list of active website placeholders. The main launch pages now
+use approved product screenshots, illustrations, and videos. Remaining assets require explicit brand/product approval;
+do not use random stock imagery or real child data.
 
 ## Hero Image Requirements
 
@@ -16,7 +16,7 @@ calm, and non-clinical.
 | --- | --- | --- | --- | --- | --- | --- |
 | `hero-parent-child-moment.webp` | 1600x1200 | WebP | Home | Primary first-impression hero image | P0 | Parent on couch or table, soft light, no prominent child face. |
 | `about-founder-moment.webp` | 1800x1200 | WebP | About | Full-bleed founding story visual | P0 | Founding team or founder working in real warm environment. |
-| `og-pravnya.png` | 1200x630 | PNG | All pages | OpenGraph/Twitter preview image | P0 | Warm photography with Pravnya wordmark overlay. |
+| `og-pravnya.png` | 1200x630 | PNG | All pages | OpenGraph/Twitter preview image | Done / approval | Branded OG image is present and referenced globally; final approval and share testing remain. |
 
 ## Product Screenshot Requirements
 
@@ -83,8 +83,8 @@ calm, and non-clinical.
 
 | Filename | Dimensions | Format | Page | Purpose | Priority | Replacement Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| `badge-app-store.svg` | Official | SVG | Home, Download, Footer | iOS download CTA | P0 | Use official Apple badge; do not redraw. |
-| `badge-google-play.svg` | Official | SVG | Home, Download, Footer | Android download CTA | P0 | Use official Google Play badge; do not redraw. |
+| `badge-app-store.svg` | Official | SVG | Future iOS CTA | iOS download CTA | Deferred | Do not ship until an iOS production URL exists; the unused placeholder was removed. |
+| `badge-google-play.png` | Official/current | PNG | Download | Android download CTA | Done / verify | Current Android CTA uses this asset and the production Play URL; confirm brand approval. |
 | `qr-ios.svg` | 512x512 | SVG | Download | Desktop QR code | P1 | Generate only after production URL exists. |
 | `qr-android.svg` | 512x512 | SVG | Download | Desktop QR code | P1 | Generate only after production URL exists. |
 
@@ -102,4 +102,3 @@ Embed requirements:
 - Provide transcript link.
 - Provide accessible title and captions.
 - Track `View Demo` event only after analytics approval.
-

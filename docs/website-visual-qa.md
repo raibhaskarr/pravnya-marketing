@@ -1,21 +1,34 @@
 # Pravnya.com Website Visual QA
 
-Date: 2026-07-01
+Date: 2026-12-07
 Reviewer: Frontend QA / Design Systems Review
 Site: `pravnya-marketing/website`
 Reference: `docs/website-design-handbook.md`
 
-## Summary
+## Current status update
+
+This document began as a historical visual review. The following findings are now superseded: primary product pages
+use real screenshots and videos; the OG image and favicon set exist; the production Google Play URL is configured;
+the header sign-in URL and legal footer links are real; Blog has published content; and Careers is now noindex.
+
+Current open checks:
+
+- Verify mobile layouts at 390px, 768px, and 834px after the latest content and navigation changes.
+- Run Lighthouse and inspect Core Web Vitals on the deployed site.
+- Test keyboard navigation, screen-reader labels, reduced motion, contrast, and form error states.
+- Validate OG image rendering, favicon loading, canonical URLs, sitemap, and robots in production.
+- Confirm GA4 is either intentionally enabled with the configured ID or absent, and that the privacy copy matches.
+- Confirm the contact form backend, spam protection, and failure handling after deployment.
+
+## Historical summary
 
 The current Pravnya.com implementation is a solid first production scaffold. It follows the approved palette, tone,
 page architecture, and core content direction from the Website Design & Content Handbook. The site builds statically,
 uses a reusable component system, includes metadata, sitemap, robots, FAQ structured data, and has accessible form and
 accordion foundations.
 
-The site is not launch-ready yet because the visual experience still depends heavily on placeholders. The biggest
-launch risk is not engineering structure; it is asset readiness and page fidelity. The homepage hero, screenshot
-sections, About page, Growth illustration, Ask Pravnya AI example, store badges, QR codes, OpenGraph image, favicon,
-and legal/footer links all need final production assets or approved pages before launch.
+The original review described an earlier placeholder-heavy state. Use the current status update above for launch
+decisions; retain the page-by-page findings below as historical context until each item is re-captured and verified.
 
 ## Validation Performed
 
@@ -262,4 +275,3 @@ No obvious typos found during this pass. Copy concerns are evidence and approval
 4. Implement or remove footer legal links.
 5. Wire contact form to production backend with spam protection.
 6. Re-run mobile visual QA after the responsive overflow fix.
-

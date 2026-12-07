@@ -44,9 +44,8 @@ npm run build
 
 ## Production TODOs
 
-- Replace placeholder image frames with approved photography and product screenshots.
+- Approve final brand, OG, founder, and company-credibility assets.
 - Wire the contact form to an approved backend with spam protection.
-- Add approved analytics integration without hardcoded production IDs.
-- Replace placeholder App Store and Google Play URLs.
-- Add legal Terms and Data Retention pages when approved.
-
+- Verify the optional GA4 deployment setting and privacy/consent posture.
+- Add an official App Store badge only when an iOS production URL exists.
+- Complete legal review of Privacy and Terms; add Data Retention or Accessibility pages only if required.
