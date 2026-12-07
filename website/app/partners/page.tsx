@@ -14,6 +14,7 @@ import { FeatureCard } from "@/components/ui/feature-card";
 import { FaqAccordion } from "@/components/ui/faq-accordion";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { pageMetadata } from "@/lib/seo";
+import { Breadcrumbs } from "@/components/seo/breadcrumbs";
 
 export const metadata: Metadata = pageMetadata("partners");
 
@@ -75,6 +76,7 @@ const partnersFaq = [
 export default function PartnersPage() {
   return (
     <>
+      <Breadcrumbs items={[{ name: "For centres", path: "/partners" }]} />
       <Hero
         eyebrow="For therapy centres & practices"
         title="Partner with Pravnya."

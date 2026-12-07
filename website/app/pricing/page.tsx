@@ -5,6 +5,7 @@ import { JsonLd } from "@/components/seo/json-ld";
 import { FaqAccordion } from "@/components/ui/faq-accordion";
 import Link from "next/link";
 import { faqJsonLd, pageMetadata } from "@/lib/seo";
+import { Breadcrumbs } from "@/components/seo/breadcrumbs";
 
 export const metadata: Metadata = pageMetadata("pricing");
 
@@ -49,6 +50,7 @@ const pricingFaq = [
 export default function PricingPage() {
   return (
     <>
+      <Breadcrumbs items={[{ name: "Pricing", path: "/pricing" }]} />
       <Hero centered eyebrow="Pricing and beta access" title="Start with the basics. Add what your family needs." body="The Free Foundation keeps the first step open to every family. Core gives you more room, while AAC Plus and Visual Schedules Plus let you add only the capabilities your family uses." />
       <section className="pb-16 md:pb-20">
         <div className="container-standard">

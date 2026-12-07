@@ -25,6 +25,7 @@ import { PhoneMockup } from "@/components/ui/screenshot-presentations";
 import { FeatureCard } from "@/components/ui/feature-card";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { pageMetadata } from "@/lib/seo";
+import { Breadcrumbs } from "@/components/seo/breadcrumbs";
 
 export const metadata: Metadata = pageMetadata("features");
 
@@ -158,6 +159,7 @@ const smallCards = [
 export default function FeaturesPage() {
   return (
     <>
+      <Breadcrumbs items={[{ name: "What you can do", path: "/features" }]} />
       <Hero centered eyebrow="What you can do" title="Log it. See it grow. Try it at home." body="Pravnya helps you record what happened, keep your child's goals in one place and see how they are growing. The AI proposes; you decide." />
       <section className="pb-20">
         <div className="container-standard grid gap-12 md:gap-16">

@@ -1,13 +1,15 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Eye, Lock, User } from "@phosphor-icons/react/dist/ssr";
+import { Buildings, Envelope, Eye, Lock, MapPin, User } from "@phosphor-icons/react/dist/ssr";
 import { Hero } from "@/components/sections/hero";
 import { CtaBanner } from "@/components/ui/cta-banner";
 import { FeatureCard } from "@/components/ui/feature-card";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { company, type Person } from "@/content/company";
 import { FounderStory } from "@/components/sections/founder-story";
-import { pageMetadata } from "@/lib/seo";
+import { organizationJsonLd, pageMetadata } from "@/lib/seo";
+import { JsonLd } from "@/components/seo/json-ld";
+import { Breadcrumbs } from "@/components/seo/breadcrumbs";
 
 export const metadata: Metadata = pageMetadata("about");
 
@@ -30,6 +32,8 @@ function PeopleGrid({ people }: { people: Person[] }) {
 export default function AboutPage() {
   return (
     <>
+      <JsonLd data={organizationJsonLd()} />
+      <Breadcrumbs items={[{ name: "About", path: "/about" }]} />
       <Hero
         eyebrow="About Pravnya"
         title="We built Pravnya because of a moment every parent knows."
@@ -99,6 +103,26 @@ export default function AboutPage() {
           </div>
         </section>
       ) : null}
+
+      <section className="bg-sage-subtle py-16 md:py-20">
+        <div className="container-standard">
+          <SectionHeading eyebrow="The company behind Pravnya" title="A product by Pravnix Labs." body="Pravnya is the family-facing product built by Pravnix Labs. We are starting with families in India and supporting families in the UAE, with a focus on private records, responsible AI and practical tools for everyday care." />
+          <div className="mx-auto mt-10 grid max-w-4xl gap-5 md:grid-cols-3">
+            {[
+              { icon: Buildings, title: "Legal entity", body: "Pravnix Labs Pvt Ltd" },
+              { icon: MapPin, title: "Where we serve", body: "India and the United Arab Emirates" },
+              { icon: Envelope, title: "Talk to us", body: "support@pravnya.com" },
+            ].map((item) => (
+              <div key={item.title} className="rounded-2xl border border-border bg-surface p-6 shadow-s">
+                <item.icon className="h-7 w-7 text-forest" aria-hidden />
+                <h3 className="mt-4 font-display text-xl text-ink">{item.title}</h3>
+                <p className="mt-2 leading-7 text-ink-secondary">{item.body}</p>
+              </div>
+            ))}
+          </div>
+          <p className="mx-auto mt-8 max-w-3xl text-center text-sm leading-6 text-ink-tertiary">We are early in the journey and are building Pravnya with families, therapists and centres. If you are considering the beta, we welcome questions about who we are, how the product works, and how we handle your information.</p>
+        </div>
+      </section>
 
       {company.legalName || company.address?.length ? (
         <section className="pb-16">
