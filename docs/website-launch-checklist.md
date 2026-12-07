@@ -1,16 +1,17 @@
 # Pravnya.com Website Launch Checklist
 
-Date: 2026-07-01
+Date: 2026-12-07
 Owner: Pravnix Labs
 Site: `pravnya-marketing/website`
 
 ## Pre-Launch Tasks
 
-- [ ] Replace all placeholder frames with approved production assets.
-- [ ] Re-run desktop, tablet, and mobile visual QA after assets are installed.
+- [x] Replace placeholder frames on the main launch pages with approved production assets.
+- [ ] Re-run desktop, tablet, and mobile visual QA against the deployed build.
 - [ ] Confirm every public claim against approved source documents.
 - [ ] Confirm pricing page should be public or mark it noindex until approved.
-- [ ] Confirm blog and careers placeholders should be public or mark noindex.
+- [x] Keep the Blog public and indexable now that it has published content.
+- [x] Mark Careers noindex and keep it out of public navigation until hiring starts.
 - [ ] Replace text wordmark with approved SVG if brand assets are ready.
 
 ## Legal Pages
@@ -23,9 +24,9 @@ Site: `pravnya-marketing/website`
 
 ## Analytics
 
-- [ ] Choose Plausible, Fathom, Google Analytics, or no analytics.
-- [ ] Add analytics script without hardcoded IDs in source.
-- [ ] Confirm privacy posture and cookie requirements.
+- [x] Use optional Google Analytics 4, enabled only through `NEXT_PUBLIC_GA4_ID`.
+- [x] Keep the analytics ID out of source code.
+- [ ] Confirm the production GA4 setting and consent/privacy posture with the owner/legal reviewer.
 - [ ] Implement events:
   - [ ] Join Beta
   - [ ] Download App
@@ -44,22 +45,22 @@ Site: `pravnya-marketing/website`
 
 ## App Store Links
 
-- [ ] Replace `#` iOS link with production App Store URL.
-- [ ] Replace `#` Android link with production Google Play URL.
-- [ ] Add official App Store badge.
-- [ ] Add official Google Play badge.
+- [x] Keep iOS download CTA hidden until an iOS production URL exists.
+- [x] Use the production Google Play URL and badge.
+- [ ] Add the official App Store badge only when an iOS app is released.
+- [x] Use the official Google Play badge.
 - [ ] Generate QR codes after production URLs exist.
 
 ## SEO Submission
 
-- [ ] Add `public/images/og-pravnya.png`.
-- [ ] Add favicon and touch icons.
+- [x] Add and reference the branded OG image.
+- [x] Add favicon and touch icons.
 - [ ] Confirm title/description for every page.
 - [ ] Confirm canonical for `/ask-pravnya-ai`.
 - [ ] Submit sitemap in Google Search Console.
 - [ ] Submit sitemap in Bing Webmaster Tools.
 - [ ] Validate FAQ structured data.
-- [ ] Decide noindex policy for future pages.
+- [x] Set Careers to noindex; keep the populated Blog indexable.
 
 ## Domain And DNS
 
@@ -123,11 +124,10 @@ Launch only when:
 
 - [ ] `npm run lint` passes.
 - [ ] `npm run build` passes.
-- [ ] No placeholder assets remain on launch pages.
+- [x] No placeholder assets are used on launch pages; the unused App Store placeholder asset has been removed.
 - [ ] No `#` links remain in public CTAs except intentionally disabled future features.
 - [ ] Legal/privacy review is complete.
 - [ ] Contact form works in production.
 - [ ] App Store / Google Play links are real or hidden.
 - [ ] Sitemap and robots are live.
 - [ ] Lighthouse and accessibility checks are complete.
-

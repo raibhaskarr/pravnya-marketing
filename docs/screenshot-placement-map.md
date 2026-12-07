@@ -1,12 +1,13 @@
 # Pravnya.com Screenshot Placement Map
 
-Date: 2026-07-01
+Date: 2026-12-07
 Owner: Product Design / Frontend
-Status: Draft
+Status: Current inventory
 
 ## Purpose
 
-This map defines where production screenshots will be used in the Pravnya.com website. Until approved screenshots are supplied, the website uses neutral screenshot-ready placeholder components. Do not fabricate app UI.
+This map records the production screenshots currently used by Pravnya.com. The older placeholder inventory has been
+superseded. Do not fabricate app UI or use real child data in new captures.
 
 ## Placement Map
 

@@ -19,7 +19,7 @@ function ScreenshotSlot({ src, alt, label, className }: ScreenshotImage & { clas
   return (
     <div
       role="img"
-      aria-label={`${label} screenshot placeholder`}
+      aria-label={`${label} product screenshot fallback`}
       className={cn(
         "flex h-full w-full items-center justify-center bg-[linear-gradient(135deg,#F8F5ED_0%,#EDF4EE_100%)] p-6 text-center",
         className,
