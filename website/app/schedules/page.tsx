@@ -6,6 +6,7 @@ import { SectionHeading } from "@/components/ui/section-heading";
 import { IpadMockup, PhoneMockup, TwoPhoneComparison } from "@/components/ui/screenshot-presentations";
 import { CtaBanner } from "@/components/ui/cta-banner";
 import { pageMetadata } from "@/lib/seo";
+import { Breadcrumbs } from "@/components/seo/breadcrumbs";
 
 export const metadata: Metadata = pageMetadata("schedules");
 
@@ -35,6 +36,7 @@ const cards = [
 export default function SchedulesPage() {
   return (
     <>
+      <Breadcrumbs items={[{ name: "Visual schedules", path: "/schedules" }]} />
       <Hero
         centered
         eyebrow="Visual schedules"

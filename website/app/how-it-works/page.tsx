@@ -7,6 +7,7 @@ import { SectionHeading } from "@/components/ui/section-heading";
 import { PhoneMockup } from "@/components/ui/screenshot-presentations";
 import { workflowSteps } from "@/content/pages/shared";
 import { pageMetadata } from "@/lib/seo";
+import { Breadcrumbs } from "@/components/seo/breadcrumbs";
 
 export const metadata: Metadata = pageMetadata("howItWorks");
 
@@ -19,7 +20,42 @@ const howFaq = [
 export default function HowItWorksPage() {
   return (
     <>
+      <Breadcrumbs items={[{ name: "How it works", path: "/how-it-works" }]} />
       <Hero centered eyebrow="How it works" title="Start with one note. Build a useful picture over time." body="Add your child, optionally upload their IEP, and log what happened. No filing system to learn." />
+      <section className="pb-16 md:pb-20">
+        <div className="container-standard">
+          <SectionHeading eyebrow="See Pravnya in action" title="A few minutes is enough to see the shape of it." body="Watch how families capture a moment, practise at home and keep useful questions close to the child's goals." />
+          <div className="mt-10 grid gap-6 lg:grid-cols-3">
+            <article className="overflow-hidden rounded-3xl border border-ink/10 bg-surface shadow-sm">
+              <video className="aspect-video w-full bg-forest-dark object-cover" controls playsInline preload="metadata" poster="/assets/screenshots/screenshot-call-explain.webp" aria-label="Pravnya parent walkthrough showing home practice and the parent view">
+                <source src="/assets/videos/pravnya-parent-walkthrough.mp4" type="video/mp4" />
+              </video>
+              <div className="p-6">
+                <h2 className="font-display text-xl text-ink">From a goal to a home try</h2>
+                <p className="mt-2 text-sm leading-6 text-ink-secondary">See the parent-facing flow: choose a next step, try it at home and keep the result with the rest of the story.</p>
+              </div>
+            </article>
+            <article className="overflow-hidden rounded-3xl border border-ink/10 bg-surface shadow-sm">
+              <video className="aspect-video w-full bg-forest-dark object-cover" controls playsInline preload="metadata" poster="/assets/screenshots/screenshot-capture.webp" aria-label="Pravnya quick capture video showing how to log a moment">
+                <source src="/assets/videos/pravnya-quick-capture.mp4" type="video/mp4" />
+              </video>
+              <div className="p-6">
+                <h2 className="font-display text-xl text-ink">Log it while it is fresh</h2>
+                <p className="mt-2 text-sm leading-6 text-ink-secondary">A short note, a photo or a voice note can become a useful record without turning the moment into paperwork.</p>
+              </div>
+            </article>
+            <article className="overflow-hidden rounded-3xl border border-ink/10 bg-surface shadow-sm">
+              <video className="aspect-video w-full bg-forest-dark object-cover" controls playsInline preload="metadata" poster="/assets/screenshots/screenshot-ask-pravnya.webp" aria-label="Ask Pravnya video showing how families can ask questions about their child's record">
+                <source src="/assets/videos/pravnya-ask-pravnya.mp4" type="video/mp4" />
+              </video>
+              <div className="p-6">
+                <h2 className="font-display text-xl text-ink">Ask with context</h2>
+                <p className="mt-2 text-sm leading-6 text-ink-secondary">Ask Pravnya uses the goals and updates you choose to keep in the record, and says when it cannot help.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
       <section className="pb-16 md:pb-20">
         <div className="container-standard">
           <Timeline steps={workflowSteps} />

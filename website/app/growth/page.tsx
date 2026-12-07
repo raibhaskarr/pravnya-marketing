@@ -4,12 +4,14 @@ import { CtaBanner } from "@/components/ui/cta-banner";
 import { SectionHeading } from "@/components/ui/section-heading";
 import Link from "next/link";
 import { pageMetadata } from "@/lib/seo";
+import { Breadcrumbs } from "@/components/seo/breadcrumbs";
 
 export const metadata: Metadata = pageMetadata("growth");
 
 export default function GrowthPage() {
   return (
     <>
+      <Breadcrumbs items={[{ name: "Growth", path: "/growth" }]} />
       <Hero centered eyebrow="Growth" title="Progress that belongs to your child alone." body="Not a percentile. Not a rank. A story of how far this specific child has come — in their own time, on their own terms." />
       <section className="pb-20">
         <div className="container-standard grid items-center gap-10 lg:grid-cols-2">

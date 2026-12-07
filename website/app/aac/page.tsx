@@ -6,6 +6,7 @@ import { SectionHeading } from "@/components/ui/section-heading";
 import { IpadMockup, PhoneMockup, TwoPhoneComparison } from "@/components/ui/screenshot-presentations";
 import { CtaBanner } from "@/components/ui/cta-banner";
 import { pageMetadata } from "@/lib/seo";
+import { Breadcrumbs } from "@/components/seo/breadcrumbs";
 
 export const metadata: Metadata = pageMetadata("aac");
 
@@ -40,6 +41,7 @@ const cards = [
 export default function AacPage() {
   return (
     <>
+      <Breadcrumbs items={[{ name: "Talking board", path: "/aac" }]} />
       <Hero
         centered
         eyebrow="AAC talking board"
