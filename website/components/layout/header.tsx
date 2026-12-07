@@ -22,14 +22,14 @@ export function Header() {
         <Link href="/" className="inline-flex items-center gap-2.5" aria-label="Pravnya home">
           {brand}
         </Link>
-        <nav className="hidden items-center gap-8 md:flex" aria-label="Primary navigation">
+        <nav className="hidden items-center gap-6 lg:flex" aria-label="Primary navigation">
           {primaryNav.map((item) => (
             <Link key={item.href} href={item.href} className="text-[15px] text-ink-secondary transition hover:text-forest">
               {item.label}
             </Link>
           ))}
         </nav>
-        <div className="hidden items-center gap-5 md:flex">
+        <div className="hidden items-center gap-5 lg:flex">
           <Link href={siteConfig.signInUrl} className="text-[15px] text-ink-secondary transition hover:text-forest">
             Sign in
           </Link>
@@ -37,7 +37,7 @@ export function Header() {
         </div>
         <button
           type="button"
-          className="inline-flex h-11 w-11 items-center justify-center rounded-full text-ink md:hidden"
+          className="inline-flex h-11 w-11 items-center justify-center rounded-full text-ink lg:hidden"
           aria-label="Open navigation"
           aria-expanded={open}
           onClick={() => setOpen(true)}
